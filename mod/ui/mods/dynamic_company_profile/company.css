@@ -1,0 +1,156 @@
+.dcp-overlay, .dcp-overlay * { box-sizing: border-box; }
+.dcp-overlay { position:absolute; top:0; bottom:0; left:0; right:0; background:rgba(0,0,0,.3); z-index:10; color:#d9ceb1; font-family:'FreeUniversal-Regular',sans-serif; font-size:1.6rem; line-height:2.1rem; }
+/* Basic image clips paint the native frame; the full texture is a safe fallback
+   for native renderers which parse but do not paint CSS border-image. */
+.dcp-dialog { position:absolute; top:3%; bottom:3%; left:3%; right:3%; width:94%; height:94%; max-width:100rem; max-height:72rem; margin:auto; background:url('coui://gfx/ui/skin/dialog_background_01.png') center/100% 100% no-repeat; border:0; }
+.dcp-native-frame { position:absolute; top:0; left:0; width:100%; height:100%; overflow:hidden; z-index:0; pointer-events:none; }
+.dcp-native-frame-piece { position:absolute; overflow:hidden; pointer-events:none; }
+.dcp-native-frame img { position:absolute; display:block; max-width:none; max-height:none; padding:0; margin:0; border:0; pointer-events:none; }
+.dcp-dialog > .dcp-heading, .dcp-dialog > .dcp-tabs, .dcp-dialog > .dcp-body { z-index:1; }
+.dcp-heading { position:absolute; top:2rem; left:3rem; right:3rem; height:3.6rem; display:flex; justify-content:space-between; align-items:center; padding:0 .5rem; }
+.dcp-title { flex:1 1 auto; min-width:0; margin:0 5rem; text-align:center; font-family:'Cinzel-Bold'; font-size:2.2rem; line-height:2.8rem; color:#e5c487; }
+.dcp-tabs { position:absolute; top:8rem; left:3rem; right:3rem; height:4.1rem; display:flex; justify-content:center; }
+.dcp-dialog .dcp-button-slot { width:5.2rem; height:3.6rem; margin-right:.5rem; flex:0 0 auto; }
+.dcp-dialog .dcp-icon-slot { width:5.2rem; height:4.1rem; }
+.dcp-dialog .dcp-heading .dcp-icon-slot { position:absolute; right:.5rem; top:0; width:4.4rem; height:3.6rem; margin-right:0; }
+.dcp-dialog .dcp-button, .dcp-dialog .dcp-button:hover, .dcp-dialog .dcp-button.is-active, .dcp-dialog .dcp-button[disabled] { position:relative; width:100%; height:100%; background-size:100% 100%; background-repeat:no-repeat; background-color:transparent; }
+.dcp-dialog .ui-control.dcp-button > .label, .dcp-dialog .ui-control.dcp-button.is-selected > .label { position:absolute; top:0; bottom:0; left:0; right:0; display:block; width:100%; height:100%; margin:0; padding:0; text-align:center; font-size:1.8rem; line-height:3.6rem; }
+.dcp-dialog .dcp-button.is-active { background-image:url('coui://gfx/ui/skin/button_03_hovered.png'); }
+.dcp-dialog .dcp-button[disabled], .dcp-dialog .dcp-button[disabled]:hover { background-image:url('coui://gfx/ui/skin/button_03_inactive.png'); color:#a7a7a7; }
+.dcp-dialog .ui-control.dcp-icon-button > .label { display:none; }
+/* Native button image rules also run on hover/press. Own the whole image box. */
+.dcp-dialog .ui-control.dcp-icon-button > img.dcp-button-icon,
+.dcp-dialog .ui-control.dcp-icon-button.is-selected > img.dcp-button-icon { position:absolute; width:2.4rem; height:2.4rem; top:0; bottom:0; left:0; right:0; margin:auto; padding:0; border:0; object-fit:contain; pointer-events:none; }
+/* Keep focus inside the native control surface, clear of the clipped list edge. */
+.dcp-overlay [tabindex]:focus { outline:none; }
+.dcp-overlay:not(.dcp-pointer-input) [tabindex='0']:not(.dcp-button):focus { background-color:rgba(229,196,135,.19); }
+.dcp-overlay:not(.dcp-pointer-input) .dcp-button:not([disabled]):focus > .label { color:#fff0bd; }
+.dcp-overlay:not(.dcp-pointer-input) .dcp-icon-button:not([disabled]):focus > .dcp-button-icon { -webkit-filter:brightness(1.45); filter:brightness(1.45); }
+.dcp-body { position:absolute; top:13rem; bottom:6.8rem; left:3rem; right:3rem; overflow:hidden; padding:1.2rem 2rem; background:transparent; border:0; }
+.dcp-native-scroll-host { position:relative; z-index:0; width:100%; height:100%; min-height:0; overflow:hidden; }
+.dcp-native-scroll-host.dcp-paged-scroll { flex:1 1 auto; height:auto; }
+.dcp-native-scroll-host > .ui-control.list { position:absolute; width:100%; height:100%; }
+.dcp-native-list .scroll-container { width:100%; padding-right:3rem; box-sizing:border-box; }
+.dcp-body p { margin:.4rem 0; }
+.dcp-body h2 { margin:1.4rem 0 1rem; font-family:'Cinzel-Bold'; font-size:1.7rem; line-height:2.1rem; color:#e5c487; font-weight:normal; }
+.dcp-muted, .dcp-subtitle { color:#b7aa8c; font-size:1.4rem; line-height:1.9rem; }
+.dcp-value { color:#e5c487; font-size:2rem; line-height:2.4rem; word-wrap:break-word; }
+.dcp-company-heading { display:flex; align-items:center; min-height:8.8rem; margin-bottom:.8rem; }
+.dcp-banner { width:6.2rem; height:8.6rem; flex:0 0 auto; margin-right:1.6rem; object-fit:contain; }
+.dcp-company-identity { min-width:0; flex:1 1 auto; }
+.dcp-company-name { color:#e5c487; font-family:'Cinzel-Bold'; font-size:2.2rem; line-height:2.8rem; word-wrap:break-word; }
+.dcp-subtitle { margin-top:.6rem; display:inline-block; }
+.dcp-stats, .dcp-company-facts { display:flex; align-items:center; border-top:1px solid #705a33; border-bottom:1px solid #705a33; padding:.8rem 0; margin-bottom:1rem; }
+.dcp-stat { display:flex; align-items:center; justify-content:center; flex:1 1 0; min-width:0; min-height:3.8rem; padding:.3rem .8rem; }
+.dcp-stat > img { width:2.6rem; height:2.6rem; object-fit:contain; margin-right:.7rem; }
+.dcp-stat-copy { min-width:0; }
+.dcp-stat-label { color:#b7aa8c; font-size:1.25rem; line-height:1.6rem; }
+.dcp-company-sheet { display:flex; align-items:flex-start; }
+.dcp-company-seals { width:52%; flex:0 0 52%; min-width:0; padding-right:2rem; }
+.dcp-recent-record { flex:1 1 auto; min-width:0; padding-left:2rem; border-left:1px solid #705a33; }
+.dcp-section-head { display:flex; align-items:center; justify-content:space-between; }
+.dcp-section-head .dcp-icon-slot { width:3.8rem; height:2.8rem; margin-top:.5rem; }
+.dcp-dialog .dcp-section-head .ui-control.dcp-icon-button > img.dcp-button-icon { width:1.6rem; height:1.6rem; }
+.dcp-honour-grid, .dcp-character-grid { display:flex; flex-wrap:wrap; align-items:flex-start; }
+.dcp-honour, .dcp-character-row { flex:0 0 4.5rem; width:4.5rem; height:4.5rem; margin:0 .5rem .5rem 0; position:relative; cursor:help; }
+.dcp-medal { width:100%; height:100%; position:relative; }
+.dcp-medal-frame { position:absolute; width:100%; height:100%; top:0; left:0; }
+.dcp-medal-art { position:absolute; width:100%; height:100%; top:0; left:0; }
+.dcp-medal-centre { position:absolute; width:50%; height:50%; top:25%; left:25%; object-fit:contain; }
+.dcp-character-row { background:transparent; padding:.6rem; }
+.dcp-character-row > img { width:100%; height:100%; object-fit:contain; }
+.dcp-character-row > .dcp-state-mark { position:absolute; width:1.3rem; height:1.3rem; right:0; bottom:0; }
+.dcp-dormant > img:first-child, .dcp-unearned { opacity:.42; }
+.dcp-record-line { display:flex; align-items:baseline; min-width:0; border-top:1px solid rgba(112,90,51,.6); padding:.75rem 0; }
+.dcp-record-day { color:#ae8c4a; flex:0 0 auto; min-width:6.7rem; padding-right:.8rem; white-space:nowrap; font-size:1.4rem; }
+.dcp-record-title { flex:1 1 auto; min-width:0; word-wrap:break-word; }
+.dcp-recent .dcp-record-title { font-size:1.5rem; line-height:2rem; }
+.dcp-open-chronicle, .dcp-entry-head, .dcp-company-open { cursor:pointer; }
+.dcp-open-chronicle:hover, .dcp-entry-head:hover, .dcp-company-open:hover { color:#f0b121; background:rgba(174,140,74,.08); }
+.dcp-empty { color:#b7aa8c; font-size:1.4rem; padding:1rem 0; }
+.dcp-view-message { position:absolute; top:0; left:0; width:100%; height:100%; display:table; text-align:center; padding:2rem; }
+.dcp-view-message-copy { display:table-cell; vertical-align:middle; }
+.dcp-body .dcp-view-message-title { font-size:1.7rem; line-height:2.2rem; padding:0; }
+.dcp-companies-view .dcp-native-list .scroll-container { padding-right:.7rem; }
+.dcp-body.dcp-has-pages { overflow:hidden; display:flex; flex-direction:column; }
+.dcp-filters { display:flex; align-items:center; flex:0 0 4.3rem; margin-bottom:.8rem; }
+.dcp-record-filters { display:flex; align-items:center; flex:0 1 auto; min-width:0; }
+.dcp-dialog .dcp-record-filters .dcp-button-slot { width:9.8rem; height:4.3rem; margin-right:.4rem; flex:0 1 9.8rem; min-width:0; }
+.dcp-dialog .dcp-record-filters .dcp-button-slot:last-child { margin-right:0; }
+/* The text texture is 98×43. Keep its proportions when the row has to shrink. */
+.dcp-dialog .ui-control.dcp-record-filter,
+.dcp-dialog .ui-control.dcp-record-filter:hover,
+.dcp-dialog .ui-control.dcp-record-filter.is-selected,
+.dcp-dialog .ui-control.dcp-record-filter[disabled] { background-size:contain; background-position:center; }
+.dcp-dialog .ui-control.dcp-record-filter[aria-pressed='true'] { background-image:url('coui://gfx/ui/skin/button_02_hovered.png'); }
+.dcp-dialog .ui-control.dcp-record-filter:active { background-image:url('coui://gfx/ui/skin/button_02_pressed.png'); }
+.dcp-dialog .ui-control.dcp-record-filter[disabled],
+.dcp-dialog .ui-control.dcp-record-filter[disabled]:hover { background-image:url('coui://gfx/ui/skin/button_02_inactive.png.png'); color:#a7a7a7; }
+/* The opaque plate sits above the middle of the canvas because the shadow extends below it. */
+.dcp-dialog .ui-control.dcp-record-filter > .label,
+.dcp-dialog .ui-control.dcp-record-filter.is-selected > .label { top:0; bottom:.4rem; left:.8rem; right:.8rem; width:auto; height:auto; display:flex; align-items:center; justify-content:center; font-size:1.3rem; line-height:1.6rem; white-space:nowrap; }
+.dcp-overlay:not(.dcp-pointer-input) .dcp-record-filter:not([disabled]):focus:after { content:''; position:absolute; top:22%; right:10%; bottom:30%; left:10%; border:1px dotted #fff0bd; border-radius:.2rem; pointer-events:none; }
+.dcp-report-date { margin-left:auto; padding-left:1rem; flex:0 0 auto; }
+.dcp-entries, .dcp-company-list { width:100%; min-width:0; padding-right:.7rem; }
+.dcp-pagination { flex:0 0 4.2rem; display:flex; align-items:center; border-top:1px solid #705a33; padding-top:.6rem; margin-top:.6rem; }
+.dcp-page-label { flex:1 1 auto; text-align:center; color:#b7aa8c; font-size:1.4rem; }
+.dcp-pagination .dcp-button-slot:last-child { margin-right:0; }
+.dcp-entry { border-top:1px solid rgba(112,90,51,.65); }
+.dcp-entry-head { display:flex; align-items:center; padding:.8rem .2rem; min-height:4.6rem; }
+.dcp-entry-icon { width:2.6rem; height:2.6rem; object-fit:contain; margin-right:1rem; }
+.dcp-entry-day { color:#ae8c4a; flex:0 0 auto; min-width:7.4rem; padding-right:.8rem; white-space:nowrap; font-size:1.4rem; }
+.dcp-entry-copy { flex:1 1 auto; min-width:0; word-wrap:break-word; }
+.dcp-entry-title { min-width:0; color:#e5c487; }
+.dcp-entry-summary { color:#d9ceb1; font-size:1.4rem; line-height:1.9rem; margin-top:.3rem; }
+.dcp-entry-toggle { flex:0 0 2rem; text-align:center; color:#e5c487; }
+.dcp-entry-detail { padding:0 2rem 1rem 11rem; word-wrap:break-word; font-size:1.4rem; line-height:1.9rem; }
+.dcp-participants { color:#b7aa8c; font-style:italic; }
+.dcp-rival-row { display:flex; align-items:center; min-height:6rem; padding:.6rem; border-top:1px solid rgba(112,90,51,.65); }
+.dcp-player-row { background:rgba(174,140,74,.12); border-left:.3rem solid #ae8c4a; padding-left:.3rem; }
+.dcp-standing { flex:0 0 5rem; text-align:center; color:#e5c487; font-size:1.8rem; }
+.dcp-movement { color:#ae8c4a; font-size:1.2rem; line-height:1.5rem; }
+.dcp-rival-art { flex:0 0 3.2rem; height:4.5rem; margin-right:1.4rem; position:relative; }
+.dcp-rival-banner { position:absolute; width:100%; height:100%; top:0; left:0; object-fit:contain; }
+.dcp-banner-placeholder { display:block; text-align:center; padding-top:1.2rem; color:#ae8c4a; font-size:2rem; }
+.dcp-rival-copy { flex:1 1 auto; min-width:0; word-wrap:break-word; }
+.dcp-rival-name { color:#e5c487; font-size:1.65rem; line-height:2.1rem; }
+.dcp-company-focus { font-size:1.25rem; line-height:1.7rem; }
+.dcp-rival-score { flex:0 0 11rem; display:flex; align-items:center; justify-content:flex-end; padding-left:1rem; }
+.dcp-rival-score > img { width:2.7rem; height:2.7rem; object-fit:contain; margin-right:.7rem; }
+.dcp-rival-score .dcp-value { font-size:1.6rem; }
+.world-screen .ui-control.dcp-topbar-button > img,
+.world-screen .ui-control.dcp-topbar-button.is-selected > img { position:absolute; top:0; bottom:0; left:0; right:0; margin:auto; width:2.4rem; height:2.4rem; padding:0; border:0; object-fit:contain; pointer-events:none; }
+.world-screen > .topbar-container .right-module-container.dcp-has-company { width:48.6rem; background-size:100% 100%; background-repeat:no-repeat; }
+.dcp-company-popup-layer { position:absolute; top:0; bottom:0; left:0; right:0; z-index:20; background:transparent; }
+.dcp-company-popup { top:7%; bottom:7%; left:5%; right:5%; width:90%; height:86%; max-width:76rem; max-height:68rem; }
+.dcp-company-popup .dcp-body { top:13rem; bottom:6.8rem; }
+.dcp-company-popup-name { font-size:2.3rem !important; line-height:2.9rem !important; margin:0 0 .5rem !important; word-wrap:break-word; }
+.dcp-company-facts .dcp-stat { flex:0 1 12rem; }
+.dcp-profile-seals { display:flex; align-items:center; flex:1 1 auto; justify-content:flex-end; }
+.dcp-profile-seal { display:flex; align-items:center; justify-content:center; margin-left:1rem; width:4.6rem; height:4.6rem; background:transparent; cursor:help; }
+.dcp-profile-seal > img { width:3rem; height:3rem; object-fit:contain; }
+.dcp-captain { margin:.6rem 0 1rem; padding:.6rem 0; }
+.dcp-captain-head { display:flex; align-items:center; }
+.dcp-captain-head > img { width:3rem; height:3rem; object-fit:contain; margin-right:1rem; }
+.dcp-captain-name { flex:1 1 auto; min-width:0; color:#e5c487; font-size:1.8rem; word-wrap:break-word; }
+.dcp-captain-label { flex:0 0 auto; margin-right:.7rem; color:#b7aa8c; font-size:1.3rem; }
+.dcp-captain-status { flex:0 0 auto; margin-left:1rem; color:#b7aa8c; font-size:1.3rem; }
+.dcp-captain-head > .dcp-captain-state { width:2.4rem; height:2.4rem; margin:0 0 0 1rem; }
+.dcp-captain-history, .dcp-company-known-chronicle { margin-top:.8rem; }
+.dcp-history-line, .dcp-company-known-entry { font-size:1.4rem; line-height:1.9rem; }
+@media (max-width:800px) {
+ .dcp-dialog { width:96%; left:2%; right:2%; }
+ .dcp-heading, .dcp-tabs, .dcp-body { left:2rem; right:2rem; }
+ .dcp-body { padding:1.2rem; }
+ .dcp-company-sheet { display:block; }
+ .dcp-company-seals { width:100%; padding-right:0; }
+ .dcp-recent-record { padding-left:0; border-left:0; }
+ .dcp-rival-score { flex-basis:8rem; }
+ .dcp-stats { flex-wrap:wrap; }
+ .dcp-stats .dcp-stat { flex-basis:50%; }
+ .dcp-rival-score > img { display:none; }
+ .dcp-company-facts .dcp-stat { flex-basis:9rem; }
+ .dcp-profile-seal { margin-left:.5rem; width:3.8rem; height:3.8rem; }
+}
+
+.dcp-entry-static { cursor:help; }

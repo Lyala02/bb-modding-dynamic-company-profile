@@ -1,0 +1,21 @@
+* text=auto eol=lf
+
+*.nut text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.css text eol=lf
+*.png binary
+*.zip binary
+
+# Preserve the runtime bytes used for the deterministic gameplay ZIP.
+/mod/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/modder/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/tools/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+
+# Validation receipts and art manifests bind the bytes of these inputs.
+/tests/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/assets-source/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/docs/wiki/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol

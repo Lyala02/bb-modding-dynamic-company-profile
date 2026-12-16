@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "version": "0.11.6",
+  "reviewDate": "2026-10-29",
+  "status": "agent_editorial_review_complete_native_human_pending",
+  "scope": "Release experience pass: company trait tooltips explain company-wide duration and recorded qualification; permanent/dormant/temporary effects, causes, dates and recovery remain explicit. All records, values, schema6/API1 and art unchanged.",
+  "charters": [
+    {
+      "key": "pale_sashes",
+      "disposition": "retain revised captain account",
+      "review": "Edmund Pell keeps the levy roll. The biography belongs only to the authored captain, never to a later namesake."
+    },
+    {
+      "key": "iron_measure",
+      "disposition": "retain revised captain account",
+      "review": "Harald Voss came from cart work. The company background remains separate from its current captain."
+    },
+    {
+      "key": "cinder_hounds",
+      "disposition": "retain revised captain account",
+      "review": "Rolf Keene handles dogs and handlers. No dog is described as a named human captain."
+    },
+    {
+      "key": "red_account",
+      "disposition": "retain revised captain account",
+      "review": "Osric Hale asks how dead men are replaced. This authored past promises no current victory."
+    }
+  ],
+  "presentation": [
+    "Three icon tabs replace five text tabs. Four native-symbol counters replace twelve labelled cards and extra metadata.",
+    "Honours and current conditions use seals. Unearned qualifications appear only after the lock control is opened; all effects and counters belong on hover.",
+    "The company profile preserves dated reported versus observed facts, captain identity and six chronological entries. Background, doctrine and work use icon tooltips.",
+    "Chronicle boilerplate becomes concise factual language; literal names and accepted historical facts remain intact.",
+    "Native MenuStack ownership, stale asynchronous reply guards and private state boundaries are retained.",
+    "Nine distinct generated company honour centres use the unchanged approved DCD frames. The composed illustration renders once; external providers retain their icon/frame fallback.",
+    "Qualification and record filters return focus to their replacement control after redraw. The in-place qualification toggle retains its scroll position.",
+    "Keyboard page turns temporarily focus the list body, then restore the exact enabled page control only from the current accepted request. Disabled boundary controls fall back to the other page direction, and delayed replies never take focus from another control or tab.",
+    "Every scrollable custom view uses the native unframed list/track/thumb, updates after data or row expansion, and destroys its widget before removal.",
+    "Deliberate programmatic focus restoration is quiet; genuine keyboard focus and mouse hover retain native tooltip help.",
+    "The current view heading, an explicit Captain role and Day-prefixed chronology dates restore useful context without removing facts or adding descriptive walls."
+  ],
+  "pending": [
+    "Source-bound native captain/profile integration and actual game pixel review",
+    "Optional short human read during the private four-mod campaign"
+  ],
+  "sources": [
+    {
+      "path": "mod/dynamic_company_profile/living_defs.nut",
+      "sha256": "ac7335228d4cab3e268494ec27102450ad87a4e20475ed0f3b453f58726964c9"
+    },
+    {
+      "path": "mod/dynamic_company_profile/character.nut",
+      "sha256": "32cc7b652882a3aa0c98359f5c6ac00ed6d655e544c23d8d4a6939591d3b802c"
+    },
+    {
+      "path": "mod/dynamic_company_profile/rivals.nut",
+      "sha256": "07d7ff44adf1006b6173253109da9d3c51b0c974bfcb98d9cfb34dda1c13fdf6"
+    },
+    {
+      "path": "mod/dynamic_company_profile/passives.nut",
+      "sha256": "c919a8b1fbc4c823cf5f68742e5ea8feae8c523d192e2e7d33e6e324a30b8b8a"
+    },
+    {
+      "path": "mod/ui/mods/dynamic_company_profile/company.js",
+      "sha256": "c67eb4fa33b4e4e82135e8e761082f93162f92fc9ba7deba98fb7a4febad4eed"
+    },
+    {
+      "path": "mod/ui/mods/dynamic_company_profile/company.css",
+      "sha256": "66f0d4290a9b4933ab89583b0b468ed78b803b4e272df72b5d70e1be796c8e65"
+    },
+    {
+      "path": "mod/dynamic_company_profile/living.nut",
+      "sha256": "b0a231ebb13e06eb582b5a833a754dbf732f26f05d465e04afa0a0f9e194a38e"
+    },
+    {
+      "path": "mod/dynamic_company_profile/companies.nut",
+      "sha256": "c7e95dd6853eced2b05a2b392c4d961c5c0a692448ec5b4b921ec75a4120a0d5"
+    },
+    {
+      "path": "mod/dynamic_company_profile/settings.nut",
+      "sha256": "62bb8d7c9e082166dbb620bd65b30d461ed82873a81dd2a68a37cbe22438e9ad"
+    },
+    {
+      "path": "mod/dynamic_company_profile/ui.nut",
+      "sha256": "577fecf0754de90964285874baf755c35f353168e92304952774bfc7a617cbec"
+    },
+    {
+      "path": "mod/scripts/ui/screens/world/company_profile_screen.nut",
+      "sha256": "c503d3a30cf5e6e4746eab805d101b287718264864b32fceb19d6f5b291513d0"
+    },
+    {
+      "path": "mod/dynamic_company_profile/captains.nut",
+      "sha256": "0e81788d71d6f7e7dfaa2e2895287c17f5883b046705ef15824d6396ec2a3445"
+    },
+    {
+      "path": "mod/dynamic_company_profile/captains_runtime.nut",
+      "sha256": "cd4cd63435b5e5fc60efc7ec20b7add9897f6f9b13dd3ccf7fcefec089ff7d51"
+    },
+    {
+      "path": "mod/dynamic_company_profile/core.nut",
+      "sha256": "0530da48399c4620c4d8575abf79380d84ca26329994999fd9c2d6a17239748d"
+    },
+    {
+      "path": "mod/dynamic_company_profile/benefits.nut",
+      "sha256": "18b0231de520f85df72c4e969d81cd87c6122de8b10d0c2625e5a2fc111f2ec9"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "version": "0.4.0",
+  "reviewDate": "2026-10-22",
+  "status": "retained_existing_art",
+  "pixelsChanged": false,
+  "scope": "Five existing DCP frames visually inspected.",
+  "humanApproval": "Original exact-hash approval scopes retained. This inventory grants no new human/native acceptance.",
+  "assets": [
+    {
+      "path": "mod/gfx/ui/mods/dynamic_company_profile/frames/common.png",
+      "sha256": "2968070aea63f936ebe31db9cd0b7fca46f111b09a886e5d44e35d44fb7e18d6",
+      "disposition": "retain",
+      "review": "Visually inspected existing export: readable silhouette/portrait and appropriate context."
+    },
+    {
+      "path": "mod/gfx/ui/mods/dynamic_company_profile/frames/legendary.png",
+      "sha256": "e5bd64f41742a4ea9e5119ae8d42214701d1f411c879707777e7ae76cf5496c2",
+      "disposition": "retain",
+      "review": "Visually inspected existing export: readable silhouette/portrait and appropriate context."
+    },
+    {
+      "path": "mod/gfx/ui/mods/dynamic_company_profile/frames/mythical.png",
+      "sha256": "e8b3008b388c414639a41d9d728ab1dd1ebfc12a4bc345d0fbfdc28d00dea5d9",
+      "disposition": "retain",
+      "review": "Visually inspected existing export: readable silhouette/portrait and appropriate context."
+    },
+    {
+      "path": "mod/gfx/ui/mods/dynamic_company_profile/frames/notable.png",
+      "sha256": "a81144b00c0ad79adb707e2cebb8f6029cef87460dd417266a94769b1df9735f",
+      "disposition": "retain",
+      "review": "Visually inspected existing export: readable silhouette/portrait and appropriate context."
+    },
+    {
+      "path": "mod/gfx/ui/mods/dynamic_company_profile/frames/renowned.png",
+      "sha256": "c8e6f658b68a3386091bb2f9fd53e4a426e3d108961578c8997be8ae2ea2c912",
+      "disposition": "retain",
+      "review": "Visually inspected existing export: readable silhouette/portrait and appropriate context."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+::DynamicCompanyProfile <- {ID="mod_dynamic_company_profile",Version="0.13.1",Mod=null,MH=null,
+    Data=null,Ready=false,Loading=false,Epoch=0,Providers={},Definitions={},Started=false};
+::DynamicCompanyProfile.MH = ::Hooks.register(::DynamicCompanyProfile.ID,::DynamicCompanyProfile.Version,"Dynamic Company Profile");
+::DynamicCompanyProfile.MH.require("mod_modern_hooks >= 0.6.0","mod_msu >= 1.9.0");
+::DynamicCompanyProfile.MH.queue(">mod_msu",function() {
+    local D=::DynamicCompanyProfile;
+    D.Mod=::MSU.Class.Mod(D.ID,D.Version,"Dynamic Company Profile");
+    ::include("dynamic_company_profile/settings");
+    ::include("dynamic_company_profile/core");
+    ::include("dynamic_company_profile/honours");
+    ::include("dynamic_company_profile/companies");
+    ::include("dynamic_company_profile/rivals");
+    ::include("dynamic_company_profile/ventures");
+    ::include("dynamic_company_profile/living_defs");
+    ::include("dynamic_company_profile/captains");
+    ::include("dynamic_company_profile/living");
+    ::include("dynamic_company_profile/character");
+    ::include("dynamic_company_profile/character_runtime");
+    ::include("dynamic_company_profile/benefits");
+    ::include("dynamic_company_profile/api");
+    ::include("dynamic_company_profile/wire_validation");
+    ::include("dynamic_company_profile/compact_codec");
+    ::include("dynamic_company_profile/runtime");
+    ::include("dynamic_company_profile/passives");
+    ::include("dynamic_company_profile/companies_runtime");
+    ::include("dynamic_company_profile/encounters");
+    ::include("dynamic_company_profile/rival_content");
+    ::include("dynamic_company_profile/rivals_runtime");
+    ::include("dynamic_company_profile/ventures_runtime");
+    ::include("dynamic_company_profile/living_runtime");
+    ::include("dynamic_company_profile/captains_runtime");
+    ::include("dynamic_company_profile/persistence");
+    ::include("dynamic_company_profile/ui");
+    ::Hooks.registerJS("ui/mods/dynamic_company_profile/company.js");
+    ::Hooks.registerCSS("ui/mods/dynamic_company_profile/company.css");
+    ::logInfo("[DCP] loaded version="+D.Version+" api=1");
+});
+::DynamicCompanyProfile.MH.queue(">mod_msu",function(){
+    ::include("dynamic_company_profile/save_guard");
+},::Hooks.QueueBucket.VeryLate);

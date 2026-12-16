@@ -1,0 +1,134 @@
+{
+  "source": "README.md",
+  "title": "Dynamic Company Profile player wiki",
+  "headings": [
+    {
+      "depth": 1,
+      "text": "Dynamic Company Profile player wiki",
+      "id": "dynamic-company-profile-player-wiki"
+    },
+    {
+      "depth": 2,
+      "text": "Contents",
+      "id": "contents"
+    },
+    {
+      "depth": 2,
+      "text": "Installation and saves",
+      "id": "installation-and-saves"
+    },
+    {
+      "depth": 2,
+      "text": "The company screen",
+      "id": "the-company-screen"
+    },
+    {
+      "depth": 2,
+      "text": "The company record and Chronicle",
+      "id": "the-company-record-and-chronicle"
+    },
+    {
+      "depth": 2,
+      "text": "All nine company honours",
+      "id": "all-nine-company-honours"
+    },
+    {
+      "depth": 2,
+      "text": "Company traditions and costs",
+      "id": "company-traditions-and-costs"
+    },
+    {
+      "depth": 2,
+      "text": "Enemy expertise and recoverable fear",
+      "id": "enemy-expertise-and-recoverable-fear"
+    },
+    {
+      "depth": 2,
+      "text": "Regional standings and rank honours",
+      "id": "regional-standings-and-rank-honours"
+    },
+    {
+      "depth": 2,
+      "text": "The 15 resident companies",
+      "id": "the-15-resident-companies"
+    },
+    {
+      "depth": 2,
+      "text": "The four established charters",
+      "id": "the-four-established-charters"
+    },
+    {
+      "depth": 2,
+      "text": "Captains and company accounts",
+      "id": "captains-and-company-accounts"
+    },
+    {
+      "depth": 2,
+      "text": "Employment losses and rebuilding",
+      "id": "employment-losses-and-rebuilding"
+    },
+    {
+      "depth": 2,
+      "text": "Settings and optional integrations",
+      "id": "settings-and-optional-integrations"
+    },
+    {
+      "depth": 2,
+      "text": "Questions and limits",
+      "id": "questions-and-limits"
+    },
+    {
+      "depth": 2,
+      "text": "Images",
+      "id": "images"
+    }
+  ],
+  "links": [
+    {
+      "source": "assets/first_victory.png",
+      "rendered": "assets/first_victory.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/ten_victories.png",
+      "rendered": "assets/ten_victories.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/five_streak.png",
+      "rendered": "assets/five_streak.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/ten_contracts.png",
+      "rendered": "assets/ten_contracts.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/thirty_days.png",
+      "rendered": "assets/thirty_days.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/twelve_members.png",
+      "rendered": "assets/twelve_members.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/top_three.png",
+      "rendered": "assets/top_three.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/unique_lead.png",
+      "rendered": "assets/unique_lead.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/rival_defeated.png",
+      "rendered": "assets/rival_defeated.png",
+      "type": "image"
+    }
+  ],
+  "bytes": 37335
+}

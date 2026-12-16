@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "version": "0.6.0",
+  "reviewDate": "2026-10-23",
+  "status": "agent_editorial_review_complete_native_human_pending",
+  "scope": "Three existing earned company honours grant capped permanent XP/barter benefits; totals and first-earned dates are readable in Overview/Honours. Four authored charter profiles and six generated identity templates remain unchanged. This is editorial/source binding, not native or human acceptance.",
+  "charters": [
+    {
+      "key": "pale_sashes",
+      "disposition": "retain",
+      "review": "Shared drill, spear line and protected bowmen; no invented founding date, captain biography or observed victory."
+    },
+    {
+      "key": "iron_measure",
+      "disposition": "retain",
+      "review": "Preparation and shield-line support; distinct from the Pale Sashes without claiming hidden present troop strength."
+    },
+    {
+      "key": "cinder_hounds",
+      "disposition": "retain",
+      "review": "Handlers, spears and exposed targets; practical prose replaces implementation/refill disclaimers."
+    },
+    {
+      "key": "red_account",
+      "disposition": "retain",
+      "review": "A large melee outfit whose axes must reach the enemy; no guaranteed victory or fictional offscreen contracts."
+    }
+  ],
+  "presentation": [
+    "Current totals are separate from future benefits, current rank qualification and contract-pay unavailability.",
+    "Ten victories and thirty inclusive company days supply +5% XP each; ten completed contracts supply +1% settlement barter. Caps are +10%/+1%.",
+    "Benefits belong to the company and remain after roster turnover; dates are existing first-earned records.",
+    "Native XP caps/scaling/rounding and settlement price modifiers remain authoritative. Fixed unscaled XP grants receive no added company multiplier.",
+    "All five approved frame hashes and four authored charter backgrounds are retained; no new pixels or human approval."
+  ],
+  "optionalNEPilot": "The actual NE 0.11.2 company-history pilot has its own exact DCP 0.5.1 source/package-bound native receipt. Proximity-based rival encounters remain separate NE-owned work.",
+  "pending": [
+    "Fresh native 0.6.0 hook/persistence confirmation under a later agreed budget",
+    "One populated company screen and the three benefit descriptions; natural achievement pacing",
+    "Separate reviewed briefs and observed-encounter boundary before proximity-based rival scenes"
+  ],
+  "sources": [
+    {
+      "path": "mod/dynamic_company_profile/rivals.nut",
+      "sha256": "bf61635d235e9dc95e4e2280a5e404886483d2915a3820e4d668cc616f50d9d3"
+    },
+    {
+      "path": "mod/dynamic_company_profile/benefits.nut",
+      "sha256": "74d31d777588736a603ed5cb6d3886ab705c308b1a9daac458cec1081cbf975e"
+    },
+    {
+      "path": "mod/dynamic_company_profile/companies.nut",
+      "sha256": "53468cfaf8b4fd5a772b6c185a6ab68cad8f83c6121d3ad50a6c291b390d9771"
+    },
+    {
+      "path": "mod/ui/mods/dynamic_company_profile/company.js",
+      "sha256": "8db115fe9bde3e8a65fe18879b34c15d03e09112bddc4b2cde022fb4eacf6057"
+    },
+    {
+      "path": "mod/ui/mods/dynamic_company_profile/company.css",
+      "sha256": "34e7e802042ff4c487f259730aa80d1c2901a02dfb2449fe76cbefed1ef7a849"
+    },
+    {
+      "path": "mod/dynamic_company_profile/ventures.nut",
+      "sha256": "62ae2690572fcce787333474fb8c6f97eeb7745dc6d684220cd9a246d9988522"
+    },
+    {
+      "path": "mod/dynamic_company_profile/settings.nut",
+      "sha256": "19ddca31a28adc83b1d75c76f86b10522524b5d6194e94989cf876e1bcac085a"
+    },
+    {
+      "path": "mod/scripts/ui/screens/world/company_profile_screen.nut",
+      "sha256": "a7ca589af56df960612a701c1b0f8c1517c0b7a7b497478b4b742737dd18f79b"
+    },
+    {
+      "path": "mod/dynamic_company_profile/passives.nut",
+      "sha256": "b5f5e707f510e3560775631020f8dcf9e5955f33311d9f5d37d8fd27a78a2c25"
+    },
+    {
+      "path": "mod/dynamic_company_profile/runtime.nut",
+      "sha256": "3d9a3fd8a2b1fc8fe183f241718b64a05f882eba1affac8fc66f36d65941fa82"
+    },
+    {
+      "path": "mod/dynamic_company_profile/api.nut",
+      "sha256": "15a0572867abb994b016e99ca3ea2954b70cf62ffaf19bd7aae6783c0c967b87"
+    },
+    {
+      "path": "mod/scripts/!mods_preload/mod_dynamic_company_profile.nut",
+      "sha256": "7f18214bdb62a222e902cc47eef465a7870531054574a7cb340f6a9f91c84255"
+    }
+  ],
+  "generatedCompanies": {
+    "count": 6,
+    "physicalLimit": 2,
+    "identity": "Campaign-seeded and retained through state changes, saves and terminal fates.",
+    "disposition": "Generated names and doctrine select coherent bounded templates; no invented witnessed victory or captain biography."
+  }
+}

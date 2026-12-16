@@ -1,0 +1,133 @@
+{
+  "version": "0.13.1",
+  "images": [
+    {
+      "file": "assets/first_victory.png",
+      "source": "mod/gfx/ui/mods/dynamic_company_profile/honours/first_victory.png",
+      "sha256": "2f0b8e1454f4ced0bc5e6be095684da34f072ff0dd4bbff933cc04acfa80e9ef",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/ten_victories.png",
+      "source": "mod/gfx/ui/mods/dynamic_company_profile/honours/ten_victories.png",
+      "sha256": "37b44d6b8857c9cb697124d89ed721be7f498ad42f30c5f54fe34af4df6257a6",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/five_streak.png",
+      "source": "mod/gfx/ui/mods/dynamic_company_profile/honours/five_streak.png",
+      "sha256": "a714822b08f174ce0385acb1f897efaab9c1de0957f389a1102edd29165e63dc",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/ten_contracts.png",
+      "source": "mod/gfx/ui/mods/dynamic_company_profile/honours/ten_contracts.png",
+      "sha256": "100ece22df7a1320c14b88a83ff42d24f5e78e4fb5cf82b81779cff9ec89f7ec",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/thirty_days.png",
+      "source": "mod/gfx/ui/mods/dynamic_company_profile/honours/thirty_days.png",
+      "sha256": "5dba680d25a623c207290e164823374210857388f3e2a2419452e0f77b9b814c",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/twelve_members.png",
+      "source": "mod/gfx/ui/mods/dynamic_company_profile/honours/twelve_members.png",
+      "sha256": "3821f1de12e9ca741b285b80baf892bfb799d6e2cfcad224e5550f4f6a5307f6",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/top_three.png",
+      "source": "mod/gfx/ui/mods/dynamic_company_profile/honours/top_three.png",
+      "sha256": "58d7173f51e09b2b2b74674319db52fed3bb12847f1e3c25aa374c59d328be7a",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/unique_lead.png",
+      "source": "mod/gfx/ui/mods/dynamic_company_profile/honours/unique_lead.png",
+      "sha256": "0e6884f83e0291d156511480a39d9c55a5e26179f73e967116421af789205c4a",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/rival_defeated.png",
+      "source": "mod/gfx/ui/mods/dynamic_company_profile/honours/rival_defeated.png",
+      "sha256": "4a7d62fe241b66efaa89c9e7650791027d76e1e99ba8bc63e63909e84b472f87",
+      "kind": "existing mod artwork, copied unchanged"
+    }
+  ],
+  "mechanical_sources": [
+    {
+      "file": "mod/dynamic_company_profile/core.nut",
+      "sha256": "f78bd95ee1d365c734256ab6f6aab5a0cabca5c60eaf2895a4a40bb397c79d4d"
+    },
+    {
+      "file": "mod/dynamic_company_profile/passives.nut",
+      "sha256": "dc0115e8058b1c1a49e2fefad2db52e0830258a41f244c1704ec5dfb3f1eca74"
+    },
+    {
+      "file": "mod/dynamic_company_profile/benefits.nut",
+      "sha256": "51356cf455721c161d6acd4696788916e5a949f6b6c6e01e5c89522708779c66"
+    },
+    {
+      "file": "mod/dynamic_company_profile/character.nut",
+      "sha256": "403119caa42cda18c8b63d6e708101d07cd75cf19c4bc36dbdeeef47cd8a08f0"
+    },
+    {
+      "file": "mod/dynamic_company_profile/companies.nut",
+      "sha256": "db039c46d85d48b360de0ec3099dba000ee2ac9567e5ce84d91c03f97a4a46d2"
+    },
+    {
+      "file": "mod/dynamic_company_profile/living_defs.nut",
+      "sha256": "ac7335228d4cab3e268494ec27102450ad87a4e20475ed0f3b453f58726964c9"
+    },
+    {
+      "file": "mod/dynamic_company_profile/living.nut",
+      "sha256": "e89b9f8373b31d09050eb04332f4db95a9b439a0978045aec34ffa6e71251fd2"
+    },
+    {
+      "file": "mod/dynamic_company_profile/living_runtime.nut",
+      "sha256": "05b5e4f5bf5557968f6fe8337523c2933cf942716a6391f0e5962658c2c4a7e0"
+    },
+    {
+      "file": "mod/dynamic_company_profile/rivals.nut",
+      "sha256": "3d55fa75b8cb3ef49e2f6a162ae5f4fef99d3f6869d89c6e682031e52f536f0b"
+    },
+    {
+      "file": "mod/dynamic_company_profile/captains.nut",
+      "sha256": "2a783c3c4c8563ba17b7be2dd227ed517bad176ab690a3034b7a83add958dfb8"
+    },
+    {
+      "file": "mod/dynamic_company_profile/captains_runtime.nut",
+      "sha256": "cd4cd63435b5e5fc60efc7ec20b7add9897f6f9b13dd3ccf7fcefec089ff7d51"
+    },
+    {
+      "file": "mod/dynamic_company_profile/encounters.nut",
+      "sha256": "71730d641a7dfe94da2a68af56afce18961c8b41485ad0aa9b09824db6a75f79"
+    },
+    {
+      "file": "mod/dynamic_company_profile/settings.nut",
+      "sha256": "62bb8d7c9e082166dbb620bd65b30d461ed82873a81dd2a68a37cbe22438e9ad"
+    },
+    {
+      "file": "mod/ui/mods/dynamic_company_profile/company.js",
+      "sha256": "fe0f8720cd49d3eea86738042620a9fec0777dd719f588435861b8cea60f17f7"
+    },
+    {
+      "file": "mod/dynamic_company_profile/character_runtime.nut",
+      "sha256": "7b32f4fe76415d8bdb860e33dffb1686761199a8db49ce7f3713500ef71dd323"
+    },
+    {
+      "file": "mod/ui/mods/dynamic_company_profile/company.css",
+      "sha256": "2e562d1a921a93bc767a8631a37d6f2cfa5691d4fafb5fb2ebec9ec26d2beda4"
+    },
+    {
+      "file": "mod/dynamic_company_profile/honours.nut",
+      "sha256": "ad2939681fb883f8820cfad0c6c99d778435f5466fd20fe182bceb5d421d4a45"
+    },
+    {
+      "file": "mod/dynamic_company_profile/api.nut",
+      "sha256": "5090284303c6015bb987aa9208612c47c144423c24d7ec6a72296f8b4eadb704"
+    }
+  ]
+}

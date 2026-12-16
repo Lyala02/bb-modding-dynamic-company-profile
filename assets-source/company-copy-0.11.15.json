@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "version": "0.11.15",
+  "reviewDate": "2026-12-02",
+  "status": "agent_editorial_review_complete_native_human_pending",
+  "scope": "Company and captain copy is retained. The focus review covers the Company overview, standing filters, Chronicle and company profile popups. Native and human acceptance are pending.",
+  "charters": [
+    {
+      "key": "pale_sashes",
+      "disposition": "retain revised captain account",
+      "review": "Edmund Pell keeps the levy roll. The biography belongs only to the authored captain, never to a later namesake."
+    },
+    {
+      "key": "iron_measure",
+      "disposition": "retain revised captain account",
+      "review": "Harald Voss came from cart work. The company background remains separate from its current captain."
+    },
+    {
+      "key": "cinder_hounds",
+      "disposition": "retain revised captain account",
+      "review": "Rolf Keene handles dogs and handlers. No dog is described as a named human captain."
+    },
+    {
+      "key": "red_account",
+      "disposition": "retain revised captain account",
+      "review": "Osric Hale asks how dead men are replaced. This authored past promises no current victory."
+    }
+  ],
+  "presentation": [
+    "Three icon tabs replace five text tabs. Four native-symbol counters replace twelve labelled cards and extra metadata.",
+    "Honours and current conditions use seals. Unearned qualifications appear only after the lock control is opened; all effects and counters belong on hover.",
+    "The company profile preserves dated reported versus observed facts, captain identity and six chronological entries. Background, doctrine and work use icon tooltips.",
+    "Chronicle boilerplate becomes concise factual language; literal names and accepted historical facts remain intact.",
+    "Native MenuStack ownership, stale asynchronous reply guards and private state boundaries are retained.",
+    "Nine distinct generated company honour centres use the unchanged approved DCD frames. The composed illustration renders once; external providers retain their icon/frame fallback.",
+    "Qualification and record filters return focus to their replacement control after redraw. The in-place qualification toggle retains its scroll position.",
+    "Keyboard page turns temporarily focus the list body, then restore the exact enabled page control only from the current accepted request. Disabled boundary controls fall back to the other page direction, and delayed replies never take focus from another control or tab.",
+    "Every scrollable custom view uses the native unframed list/track/thumb, updates after data or row expansion, and destroys its widget before removal.",
+    "Deliberate programmatic focus restoration is quiet; genuine keyboard focus and mouse hover retain native tooltip help.",
+    "The current view heading, an explicit Captain role and Day-prefixed chronology dates restore useful context without removing facts or adding descriptive walls.",
+    "Honours use vanilla perk-art scale; conditions use unframed symbols. All native button image and label states share an explicitly centered box. The active tab uses the native skin without an added outer box.",
+    "Overview fits its real content, while Chronicle and companies preserve the full reading viewport. Pending/refused requests show one brief state and no unusable paging buttons. Captain memories use literal names with brief human verbs; full provenance remains on hover.",
+    "An ended company is not labelled as the captain dying; one matching visible fate is shown once, and report dates are explicitly labelled.",
+    "Native30% modal dimming is applied once; nested company profiles keep parent context visible. The1024px native dialog frame is sliced at its header/sides/footer, with CSS-inset content fitting to preserve its geometry at4K.",
+    "ActualCoherent does not paint CSSborder-image reliably. Nine basic clippedDIV+IMG pieces now draw the native1024frame, with an ordinary fullbackground fallback; no dependency on CSSborder-image or complexgradients.",
+    "Small visible stat names, current captain state words and explicit unearned mode supplement the existing native icons. Empty/loading/refusal states sit in the usable list area; no unsupported refusal cause is guessed. Report score columns reserve the same native gutter with or without overflow.",
+    "All company status and Chronicle category choices are visible native text buttons. The selected view uses aria-pressed, keeps its focus on redraw and resets its page; native pointer press styling is transient.",
+    "Page Up/Down and Home/End scroll only the focused overflowing native reading viewport; tooltip, modifier and native navigation ownership remain intact.",
+    "Chronicle tooltips contain bounded reading instructions; full story and participant text stay in the expanded row.",
+    "Matching day/work/result/reported news joins the visible captain-history row; other provenance or unshown history keeps its separate news row.",
+    "Recent Chronicle controls open and focus the exact record. Chronicle filters flex within small windows.",
+    "Company recovery describes mustering or a return to the field. Employment requires a separate reported work entry.",
+    "Mouse focus no longer draws a selection box around filters, counters, seals or report rows. The current filter is shown by its existing native button plate.",
+    "Keyboard focus stays visible inside the control through label emphasis, icon brightness or a filled surface. Focus restoration and tooltip help are retained."
+  ],
+  "pending": [
+    "Source-bound native captain/profile integration and actual game pixel review",
+    "Optional short human read during the private four-mod campaign"
+  ],
+  "sources": [
+    {
+      "path": "mod/dynamic_company_profile/living_defs.nut",
+      "sha256": "ac7335228d4cab3e268494ec27102450ad87a4e20475ed0f3b453f58726964c9"
+    },
+    {
+      "path": "mod/dynamic_company_profile/character.nut",
+      "sha256": "32cc7b652882a3aa0c98359f5c6ac00ed6d655e544c23d8d4a6939591d3b802c"
+    },
+    {
+      "path": "mod/dynamic_company_profile/rivals.nut",
+      "sha256": "3d55fa75b8cb3ef49e2f6a162ae5f4fef99d3f6869d89c6e682031e52f536f0b"
+    },
+    {
+      "path": "mod/dynamic_company_profile/passives.nut",
+      "sha256": "c919a8b1fbc4c823cf5f68742e5ea8feae8c523d192e2e7d33e6e324a30b8b8a"
+    },
+    {
+      "path": "mod/ui/mods/dynamic_company_profile/company.js",
+      "sha256": "51f09a830ba17d841cf0c7f089e7c24884ecdcbea145faf182d8b5781897fb39"
+    },
+    {
+      "path": "mod/ui/mods/dynamic_company_profile/company.css",
+      "sha256": "df8badd08693427ca9f89511b0930bd01885f6d914f78e0901228eb5cddbaa20"
+    },
+    {
+      "path": "mod/dynamic_company_profile/living.nut",
+      "sha256": "b0a231ebb13e06eb582b5a833a754dbf732f26f05d465e04afa0a0f9e194a38e"
+    },
+    {
+      "path": "mod/dynamic_company_profile/companies.nut",
+      "sha256": "c7e95dd6853eced2b05a2b392c4d961c5c0a692448ec5b4b921ec75a4120a0d5"
+    },
+    {
+      "path": "mod/dynamic_company_profile/settings.nut",
+      "sha256": "62bb8d7c9e082166dbb620bd65b30d461ed82873a81dd2a68a37cbe22438e9ad"
+    },
+    {
+      "path": "mod/dynamic_company_profile/ui.nut",
+      "sha256": "577fecf0754de90964285874baf755c35f353168e92304952774bfc7a617cbec"
+    },
+    {
+      "path": "mod/scripts/ui/screens/world/company_profile_screen.nut",
+      "sha256": "c503d3a30cf5e6e4746eab805d101b287718264864b32fceb19d6f5b291513d0"
+    },
+    {
+      "path": "mod/dynamic_company_profile/captains.nut",
+      "sha256": "16e529537e72440d29de6a30b76ca14021d70233d599ede1f7fceae353a9c313"
+    },
+    {
+      "path": "mod/dynamic_company_profile/captains_runtime.nut",
+      "sha256": "cd4cd63435b5e5fc60efc7ec20b7add9897f6f9b13dd3ccf7fcefec089ff7d51"
+    },
+    {
+      "path": "mod/dynamic_company_profile/core.nut",
+      "sha256": "0530da48399c4620c4d8575abf79380d84ca26329994999fd9c2d6a17239748d"
+    },
+    {
+      "path": "mod/dynamic_company_profile/benefits.nut",
+      "sha256": "18b0231de520f85df72c4e969d81cd87c6122de8b10d0c2625e5a2fc111f2ec9"
+    }
+  ],
+  "priorReview": {
+    "path": "assets-source/company-copy-0.11.14.json",
+    "sha256": "d197088885a8f9ce59f1ba7274fa15ab08c0ff62b1dcee43b7d5580456a4b5b0"
+  }
+}

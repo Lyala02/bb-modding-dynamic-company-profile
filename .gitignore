@@ -1,0 +1,17 @@
+/artifacts/
+/dependencies/
+/node_modules/
+/.venv/
+__pycache__/
+*.py[cod]
+*.cnut
+*.dat
+*.sav
+*.log
+.env*
+!.env.example
+/.pytest_cache/
+/.mypy_cache/
+/release/*.zip
+/modder/*.zip
+/release/*/validation-summary.json

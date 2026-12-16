@@ -1,0 +1,327 @@
+{
+  "mod": "Dynamic Company Profile",
+  "version": "0.13.1",
+  "updated": "2026-12-16",
+  "honours": [
+    {
+      "id": "first_victory",
+      "name": "First Blood",
+      "qualification": "Win a campaign battle.",
+      "goal": 1,
+      "tier": "Common",
+      "effect": "Recognition; no additional stat or contract-pay bonus.",
+      "image": "assets/first_victory.png"
+    },
+    {
+      "id": "ten_victories",
+      "name": "A Proven Company",
+      "qualification": "Win ten campaign battles.",
+      "goal": 10,
+      "tier": "Notable",
+      "effect": "+5% company experience.",
+      "image": "assets/ten_victories.png"
+    },
+    {
+      "id": "five_streak",
+      "name": "Unbroken",
+      "qualification": "Win five campaign battles in succession.",
+      "goal": 5,
+      "tier": "Notable",
+      "effect": "Recognition; no additional stat or contract-pay bonus.",
+      "image": "assets/five_streak.png"
+    },
+    {
+      "id": "ten_contracts",
+      "name": "A Word Kept",
+      "qualification": "Complete ten contracts.",
+      "goal": 10,
+      "tier": "Notable",
+      "effect": "+1 percentage point to buying and selling barter.",
+      "image": "assets/ten_contracts.png"
+    },
+    {
+      "id": "thirty_days",
+      "name": "A Month Under Arms",
+      "qualification": "Remain in service for thirty days.",
+      "goal": 30,
+      "tier": "Common",
+      "effect": "+5% company experience.",
+      "image": "assets/thirty_days.png"
+    },
+    {
+      "id": "twelve_members",
+      "name": "A Full Company",
+      "qualification": "Reach twelve permanent company members.",
+      "goal": 12,
+      "tier": "Common",
+      "effect": "Recognition; no additional stat or contract-pay bonus.",
+      "image": "assets/twelve_members.png"
+    },
+    {
+      "id": "top_three",
+      "name": "A Name Worth Hiring",
+      "qualification": "Hold a reported top-three place with four assessed competitors and 2,500 renown for seven observed days.",
+      "goal": 7,
+      "tier": "Renowned",
+      "effect": "Recognition; no additional stat or contract-pay bonus.",
+      "image": "assets/top_three.png"
+    },
+    {
+      "id": "unique_lead",
+      "name": "First Among Free Companies",
+      "qualification": "Hold the unique reported lead with four assessed competitors and 6,000 renown for seven observed days.",
+      "goal": 7,
+      "tier": "Legendary",
+      "effect": "Recognition; no additional stat or contract-pay bonus.",
+      "image": "assets/unique_lead.png"
+    },
+    {
+      "id": "rival_defeated",
+      "name": "A Rival Laid Low",
+      "qualification": "Destroy one of the four chartered rivals in a victorious company battle.",
+      "goal": 1,
+      "tier": "Renowned",
+      "effect": "Recognition; no additional stat or contract-pay bonus.",
+      "image": "assets/rival_defeated.png"
+    }
+  ],
+  "resident_specialities": [
+    {
+      "id": "undead_hunters",
+      "name": "Undead hunters",
+      "description": "They take work around old graves and ruined settlements, where ordinary watchmen refuse to stay after dark.",
+      "assignment_weights": {
+        "watch": 10,
+        "escort": 10,
+        "patrol": 15,
+        "beast": 10,
+        "undead": 40,
+        "siege": 15
+      },
+      "roles": {
+        "front": 40,
+        "pole": 20,
+        "ranged": 40,
+        "dog": 0
+      },
+      "preferred_assignment": "undead",
+      "preferred_risk_adjustment": -8
+    },
+    {
+      "id": "beast_slayers",
+      "name": "Beast slayers",
+      "description": "They hire out to follow tracks away from the road, with dogs when the country allows it.",
+      "assignment_weights": {
+        "watch": 10,
+        "escort": 10,
+        "patrol": 20,
+        "beast": 40,
+        "undead": 10,
+        "siege": 10
+      },
+      "roles": {
+        "front": 35,
+        "pole": 25,
+        "ranged": 25,
+        "dog": 15
+      },
+      "preferred_assignment": "beast",
+      "preferred_risk_adjustment": -8
+    },
+    {
+      "id": "greenskin_fighters",
+      "name": "Greenskin fighters",
+      "description": "They seek employers troubled by orcs and goblins, and ask enough to replace the men such work costs.",
+      "assignment_weights": {
+        "watch": 10,
+        "escort": 15,
+        "patrol": 25,
+        "beast": 15,
+        "undead": 10,
+        "siege": 25
+      },
+      "roles": {
+        "front": 55,
+        "pole": 25,
+        "ranged": 20,
+        "dog": 0
+      },
+      "preferred_assignment": "patrol",
+      "preferred_risk_adjustment": -6
+    },
+    {
+      "id": "caravan_guards",
+      "name": "Caravan guards",
+      "description": "Merchants hire them to stay with the carts, through the day's march and the night beside the load.",
+      "assignment_weights": {
+        "watch": 25,
+        "escort": 40,
+        "patrol": 15,
+        "beast": 5,
+        "undead": 5,
+        "siege": 10
+      },
+      "roles": {
+        "front": 40,
+        "pole": 20,
+        "ranged": 40,
+        "dog": 0
+      },
+      "preferred_assignment": "escort",
+      "preferred_risk_adjustment": -8
+    },
+    {
+      "id": "border_wardens",
+      "name": "Border wardens",
+      "description": "They take boundary work: patrols, gates and the ground between two settlements.",
+      "assignment_weights": {
+        "watch": 25,
+        "escort": 15,
+        "patrol": 30,
+        "beast": 10,
+        "undead": 5,
+        "siege": 15
+      },
+      "roles": {
+        "front": 35,
+        "pole": 30,
+        "ranged": 35,
+        "dog": 0
+      },
+      "preferred_assignment": "patrol",
+      "preferred_risk_adjustment": -6
+    },
+    {
+      "id": "siege_veterans",
+      "name": "Siege veterans",
+      "description": "They hire on to hold a breach, a wall or the ditch in front of one.",
+      "assignment_weights": {
+        "watch": 15,
+        "escort": 10,
+        "patrol": 15,
+        "beast": 10,
+        "undead": 10,
+        "siege": 40
+      },
+      "roles": {
+        "front": 45,
+        "pole": 35,
+        "ranged": 20,
+        "dog": 0
+      },
+      "preferred_assignment": "siege",
+      "preferred_risk_adjustment": -8
+    },
+    {
+      "id": "pathfinders",
+      "name": "Pathfinders",
+      "description": "They sell knowledge of routes: where a column can pass and where it should not.",
+      "assignment_weights": {
+        "watch": 15,
+        "escort": 20,
+        "patrol": 30,
+        "beast": 15,
+        "undead": 10,
+        "siege": 10
+      },
+      "roles": {
+        "front": 25,
+        "pole": 25,
+        "ranged": 45,
+        "dog": 5
+      },
+      "preferred_assignment": "patrol",
+      "preferred_risk_adjustment": -4
+    },
+    {
+      "id": "disciplined_generalists",
+      "name": "Disciplined generalists",
+      "description": "They take ordinary mercenary work and teach each replacement the same drill.",
+      "assignment_weights": {
+        "watch": 20,
+        "escort": 20,
+        "patrol": 20,
+        "beast": 15,
+        "undead": 15,
+        "siege": 10
+      },
+      "roles": {
+        "front": 40,
+        "pole": 30,
+        "ranged": 30,
+        "dog": 0
+      },
+      "preferred_assignment": "watch",
+      "preferred_risk_adjustment": -4
+    }
+  ],
+  "resident_assignments": [
+    {
+      "id": "watch",
+      "name": "Watch duty",
+      "base_days": 4,
+      "base_pay": 280,
+      "base_danger": 28,
+      "local": true
+    },
+    {
+      "id": "escort",
+      "name": "Caravan escort",
+      "base_days": 6,
+      "base_pay": 420,
+      "base_danger": 34,
+      "local": false
+    },
+    {
+      "id": "patrol",
+      "name": "Patrol",
+      "base_days": 5,
+      "base_pay": 360,
+      "base_danger": 42,
+      "local": false
+    },
+    {
+      "id": "beast",
+      "name": "Beast hunt",
+      "base_days": 7,
+      "base_pay": 520,
+      "base_danger": 58,
+      "local": false
+    },
+    {
+      "id": "undead",
+      "name": "Undead expedition",
+      "base_days": 8,
+      "base_pay": 560,
+      "base_danger": 64,
+      "local": false
+    },
+    {
+      "id": "siege",
+      "name": "Siege support",
+      "base_days": 7,
+      "base_pay": 500,
+      "base_danger": 56,
+      "local": false
+    }
+  ],
+  "coverage": [
+    "installation and saves",
+    "three UI tabs and profile popup",
+    "company counters and 512-row Chronicle",
+    "all 9 honours",
+    "XP and barter caps",
+    "provisions and wage traits",
+    "all 3 areas of enemy expertise",
+    "fear duration/recovery/immunity",
+    "rank and report rules",
+    "15 residents",
+    "4 charters and captains",
+    "all 8 specialities",
+    "all 6 employment types",
+    "real native population/losses/rebuilding",
+    "captain succession/provenance",
+    "MSU setting and unavailable rank pay",
+    "optional integrations"
+  ]
+}

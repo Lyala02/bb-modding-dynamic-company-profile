@@ -1,0 +1,2 @@
+# Verified read-only honour checks and exact nine-PNG reproduction.
+Pillow==13.0.0

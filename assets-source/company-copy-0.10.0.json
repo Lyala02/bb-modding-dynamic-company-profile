@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "version": "0.10.0",
+  "reviewDate": "2026-10-26",
+  "status": "agent_editorial_review_complete_native_human_pending",
+  "scope": "Agent source editorial review, preserving earlier company/Character prose. Adds four captain biographies, eight focus introductions, three voices per style and twelve neutral linking lines. This receipt certifies no native gameplay, natural balance or human taste.",
+  "charters": [
+    {
+      "key": "pale_sashes",
+      "disposition": "retain revised captain account",
+      "review": "Edmund Pell keeps the levy roll. The biography belongs only to the authored captain, never to a later namesake."
+    },
+    {
+      "key": "iron_measure",
+      "disposition": "retain revised captain account",
+      "review": "Harald Voss came from cart work. The company background remains separate from its current captain."
+    },
+    {
+      "key": "cinder_hounds",
+      "disposition": "retain revised captain account",
+      "review": "Rolf Keene handles dogs and handlers. No dog is described as a named human captain."
+    },
+    {
+      "key": "red_account",
+      "disposition": "retain revised captain account",
+      "review": "Osric Hale asks how dead men are replaced. This authored past promises no current victory."
+    }
+  ],
+  "presentation": [
+    "Rankings remain compact. Opening a row shows its separate profile popup and dated public history; no embedded company chronicle.",
+    "Current captain and enduring company charter are separate. Dead, escaped, departed and unknown captains do not speak as current leaders.",
+    "An initial appointment does not claim a previous captain existed. Appointment copy contains no implementation explanation about extra heads.",
+    "Work linking lines do not claim success after a setback or the same captain after succession. Work names and previous captain names remain visible.",
+    "All six retained history descriptors are chronological with stable same-day order. Uncertainty and reported versus seen provenance remain explicit.",
+    "UI labels preserve actual report dates and outcome dates, Unknown headcount, unavailable rank pay and scoped current utility effects.",
+    "Private treasury, coordinates, hidden assignments, troop indexes and lease identifiers never become profile text.",
+    "Opening/rerendering profiles must not mutate the incoming history sidecar. Browser and actual native pixels are separate qualification.",
+    "The existing eight focuses, six assignment families, twelve terminal scenarios and five approved frame images are retained."
+  ],
+  "pending": [
+    "Source-bound native captain/profile integration and actual game pixel review",
+    "Optional short human read during the private four-mod campaign"
+  ],
+  "sources": [
+    {
+      "path": "mod/dynamic_company_profile/living_defs.nut",
+      "sha256": "ac7335228d4cab3e268494ec27102450ad87a4e20475ed0f3b453f58726964c9"
+    },
+    {
+      "path": "mod/dynamic_company_profile/character.nut",
+      "sha256": "32cc7b652882a3aa0c98359f5c6ac00ed6d655e544c23d8d4a6939591d3b802c"
+    },
+    {
+      "path": "mod/dynamic_company_profile/rivals.nut",
+      "sha256": "07d7ff44adf1006b6173253109da9d3c51b0c974bfcb98d9cfb34dda1c13fdf6"
+    },
+    {
+      "path": "mod/dynamic_company_profile/passives.nut",
+      "sha256": "c919a8b1fbc4c823cf5f68742e5ea8feae8c523d192e2e7d33e6e324a30b8b8a"
+    },
+    {
+      "path": "mod/ui/mods/dynamic_company_profile/company.js",
+      "sha256": "b41d4f96fe5a6f9f76be293e690eb6e49c3403ace7192bac66e3a768851a3c47"
+    },
+    {
+      "path": "mod/ui/mods/dynamic_company_profile/company.css",
+      "sha256": "90ba178092bcea55b0f2713c1187f207023161876fc9e8f7bb535eac92ea3d78"
+    },
+    {
+      "path": "mod/dynamic_company_profile/living.nut",
+      "sha256": "b0a231ebb13e06eb582b5a833a754dbf732f26f05d465e04afa0a0f9e194a38e"
+    },
+    {
+      "path": "mod/dynamic_company_profile/companies.nut",
+      "sha256": "f3a8c2900a3c9ae1695df2307add6d15c85540e58654000a1a40a34b6d9f90e7"
+    },
+    {
+      "path": "mod/dynamic_company_profile/settings.nut",
+      "sha256": "62bb8d7c9e082166dbb620bd65b30d461ed82873a81dd2a68a37cbe22438e9ad"
+    },
+    {
+      "path": "mod/dynamic_company_profile/ui.nut",
+      "sha256": "577fecf0754de90964285874baf755c35f353168e92304952774bfc7a617cbec"
+    },
+    {
+      "path": "mod/scripts/ui/screens/world/company_profile_screen.nut",
+      "sha256": "c503d3a30cf5e6e4746eab805d101b287718264864b32fceb19d6f5b291513d0"
+    },
+    {
+      "path": "mod/dynamic_company_profile/captains.nut",
+      "sha256": "0e81788d71d6f7e7dfaa2e2895287c17f5883b046705ef15824d6396ec2a3445"
+    },
+    {
+      "path": "mod/dynamic_company_profile/captains_runtime.nut",
+      "sha256": "0e35ad739c181b0ceb634e348ee356ba2e2154024a9bdb98331e2bd37528a984"
+    }
+  ]
+}

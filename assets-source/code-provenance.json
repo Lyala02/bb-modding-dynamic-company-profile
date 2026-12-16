@@ -1,0 +1,17 @@
+[
+  {
+    "source": "compact_codec.nut",
+    "sha256": "e3e45f4afd876e282f8fb96634ff6bd7136dfc4281727b9f50bee46ec98249d4"
+  },
+  {
+    "source": "archive_codec.nut",
+    "sha256": "6fff282c71ea5ef7271f15bbac0ae78f91a7f5293e4b111dfea552acf22e950a"
+  },
+  {
+    "sourceProject": "Dynamic Character Dossier",
+    "source": "mod/dynamic_character_dossier/core/extensions.nut",
+    "sha256": "f620a6d8253acaa8357d137944a0b31d21e4b7a3f308a4217d5f8da2ef2e2f36",
+    "destination": "mod/dynamic_company_profile/core.nut:text",
+    "adaptation": "Strict bounded UTF-8 decoder; DCP retains its own plain-text markup exclusions and unchanged byte limits."
+  }
+]

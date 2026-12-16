@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "version": "0.5.0",
+  "reviewDate": "2026-10-22",
+  "status": "agent_editorial_review_complete_native_human_pending",
+  "scope": "Retained four authored charters and four-tab reading; six generated identity profiles use reported background and practical doctrine. Public rows and sidecars exclude treasury, exact native location, physical/offscreen state and current unobserved assignment.",
+  "charters": [
+    {
+      "key": "pale_sashes",
+      "disposition": "retain",
+      "review": "Shared drill, spear line and protected bowmen; no invented founding date, captain biography or observed victory."
+    },
+    {
+      "key": "iron_measure",
+      "disposition": "retain",
+      "review": "Preparation and shield-line support; distinct from the Pale Sashes without claiming hidden present troop strength."
+    },
+    {
+      "key": "cinder_hounds",
+      "disposition": "retain",
+      "review": "Handlers, spears and exposed targets; practical prose replaces implementation/refill disclaimers."
+    },
+    {
+      "key": "red_account",
+      "disposition": "retain",
+      "review": "A large melee outfit whose axes must reach the enemy; no guaranteed victory or fictional offscreen contracts."
+    }
+  ],
+  "presentation": [
+    "Authored background and preferred doctrine are separate from dated published observations.",
+    "Company, brother membership and optional Dossier identities remain separate; charter profiles bind by owner and exact UID, never display name.",
+    "Honours retain first-earned dates; current rank qualification and observed hold are separately labelled. No passive or contract-pay bonus ships.",
+    "One page can be opened/folded for continuous reading; participant names are labelled as historical observations.",
+    "Five existing exact-hash frames are retained under assets-source/review-0.4.0.json; no new pixels or new human approval."
+  ],
+  "optionalNEPilot": "docs/COMPANY_STORY_PILOT_0_4.md; selected briefs only, actual producer and pacing acceptance pending.",
+  "pending": [
+    "Native standalone and independent cold-process checks on final0.4bytes",
+    "Few human charter/profile and representative full-story reads",
+    "Ordinary weekly reports and charter employment sequence before any balance/cadence change"
+  ],
+  "sources": [
+    {
+      "path": "mod/dynamic_company_profile/rivals.nut",
+      "sha256": "bf61635d235e9dc95e4e2280a5e404886483d2915a3820e4d668cc616f50d9d3"
+    },
+    {
+      "path": "mod/dynamic_company_profile/benefits.nut",
+      "sha256": "74d31d777588736a603ed5cb6d3886ab705c308b1a9daac458cec1081cbf975e"
+    },
+    {
+      "path": "mod/dynamic_company_profile/companies.nut",
+      "sha256": "230b8284f2a61af053e8cf90dee3950860e1dbf3be9ba83d0561b5b1d5d3ad2e"
+    },
+    {
+      "path": "mod/ui/mods/dynamic_company_profile/company.js",
+      "sha256": "462b6971a87e70bf743091940cc7ea018d5d86e1183d7b47d5c2e046c7652683"
+    },
+    {
+      "path": "mod/ui/mods/dynamic_company_profile/company.css",
+      "sha256": "1f24c78f195a0912b9786de322b260c2588a9e1d3d4fa41eb849f5a997d82556"
+    },
+    {
+      "path": "mod/dynamic_company_profile/ventures.nut",
+      "sha256": "3f8d469d236631760fda72db148d062b8ac74b98d757d9d4a99d8442dfc140fa"
+    },
+    {
+      "path": "mod/dynamic_company_profile/settings.nut",
+      "sha256": "19ddca31a28adc83b1d75c76f86b10522524b5d6194e94989cf876e1bcac085a"
+    },
+    {
+      "path": "mod/scripts/ui/screens/world/company_profile_screen.nut",
+      "sha256": "a7ca589af56df960612a701c1b0f8c1517c0b7a7b497478b4b742737dd18f79b"
+    }
+  ],
+  "generatedCompanies": {
+    "count": 6,
+    "physicalLimit": 2,
+    "identity": "Campaign-seeded and retained through state changes, saves and terminal fates.",
+    "disposition": "Generated names and doctrine select coherent bounded templates; no invented witnessed victory or captain biography."
+  }
+}

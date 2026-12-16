@@ -1,0 +1,520 @@
+{
+  "status": "passed",
+  "decision": "defer_rank_pay",
+  "productionPayHooks": 0,
+  "families": [
+    {
+      "contract": "arena_contract",
+      "sha256": "582029a809bcda366d4d173bf8f9f72183a6b177c709b310a996f246766246b7",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "arena_tournament_contract",
+      "sha256": "356b490c46a41277a5c1830112a0e65a1234cdb57280fbec90b361664361815c",
+      "paymentMultCalls": 0,
+      "poolReferences": 0,
+      "paymentGetters": []
+    },
+    {
+      "contract": "barbarian_king_contract",
+      "sha256": "ccc3b90f6d539e6351069d5666d163359e810ff02ab946f7cf2928eec4d129bf",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "big_game_hunt_contract",
+      "sha256": "ef894d346542cc05faaa1460077f7f763bbd46db32f093c583f30baa40efa6e3",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getOnCompletion",
+        "getPerCount"
+      ]
+    },
+    {
+      "contract": "break_greenskin_siege_contract",
+      "sha256": "427e5b80f82bce7ddc953b00d32b2480e11f171d0bf76f678b473103f64ec9b3",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "confront_warlord_contract",
+      "sha256": "939faceffc5932a4e724f835b5d55d3c21bb36f28981f599944209b0aea5b081",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "conquer_holy_site_contract",
+      "sha256": "2a60d29cd6243df3eef41eb94a24d6650e001f0b6b64d6cbd7249e3ae8eea3b1",
+      "paymentMultCalls": 1,
+      "poolReferences": 2,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "conquer_holy_site_southern_contract",
+      "sha256": "9b245d3f3c320fffe5e5069fc1f45cd14ed7d1a41f15c870186c6021e0e883fc",
+      "paymentMultCalls": 1,
+      "poolReferences": 2,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "decisive_battle_contract",
+      "sha256": "e3978c244f1c9f1c7328f14b8e82515a1d2357c2cc4fbb7d9731041106efe18a",
+      "paymentMultCalls": 1,
+      "poolReferences": 3,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "defend_holy_site_contract",
+      "sha256": "b1ce508efb4dd1f6ce226dcd4f57d11a469562b0a04dd806da95fd6672bd225d",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "defend_holy_site_southern_contract",
+      "sha256": "4b2f09ab0789a91b3df52302989e19a39f7b087779d4694b87307040ce89827e",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "defend_settlement_bandits_contract",
+      "sha256": "8864418e7989b3420023122cbe36d92b2a3d36018134ddde75591bbd085173ee",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "defend_settlement_greenskins_contract",
+      "sha256": "da3f947370da9a04a1a328ee4323750c0a1cc80774c0c23d489dbea46ce259df",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "deliver_item_contract",
+      "sha256": "34494a45582ddaece5689b5e20038f8830eafe4e4bb645024ed2e898232e1502",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "destroy_goblin_camp_contract",
+      "sha256": "6c6733502300068731eca1cac02765b57ef9054677cc568f631b1a39b02364fb",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "destroy_orc_camp_contract",
+      "sha256": "6dcb5226b369357b34765efa5a28fb79bce30cdf6a8b4dac846edb8bfbf4e2bc",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion",
+        "getPerCount"
+      ]
+    },
+    {
+      "contract": "discover_location_contract",
+      "sha256": "c99cba11362564a4c1420ec1d8beddf2bfb0f99c9758fcea9a2008c99b3d7030",
+      "paymentMultCalls": 1,
+      "poolReferences": 3,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "drive_away_bandits_contract",
+      "sha256": "1b9ecf2885de30960a7b5ae19d657180b799241698cec6b0e2095c4e44a06ca7",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "drive_away_barbarians_contract",
+      "sha256": "d72c7b958c70be6b81ce160875bee4807ec90904477a378bfd7dfe94f8602536",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "drive_away_nomads_contract",
+      "sha256": "07aed100e024dad39a954dc80ddcd0a5b838699fb17193857eab404cddb20e3a",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "escort_caravan_contract",
+      "sha256": "5909822daacc901e753891a41dc097f8692b8ba17c8fb99e771065f0912e1827",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion",
+        "getPerCount"
+      ]
+    },
+    {
+      "contract": "escort_envoy_contract",
+      "sha256": "1f6baca25fa9e0a64ccdbef60d75a53fcf0b1b985677e1d6a4b7a121657ba59a",
+      "paymentMultCalls": 1,
+      "poolReferences": 2,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "find_artifact_contract",
+      "sha256": "eca05ab177df662d84403564b34a832af20dbfa67e41208b635e01c904fc8c31",
+      "paymentMultCalls": 1,
+      "poolReferences": 3,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "free_greenskin_prisoners_contract",
+      "sha256": "e9dd033716a2b84852d55faf3500c9276dc182916bf7e78dfadaae4605b100e6",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "hold_chokepoint_contract",
+      "sha256": "f515810c2b4f51ea140def943cf2bf29fef00d7f8c5e6bd84be30dd1f2c03bf1",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "hunting_alps_contract",
+      "sha256": "ddadbd8ac5071e1be5d7f8aeafa3a1dc3daf75ab534192b7a6af7901e180caf3",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "hunting_hexen_contract",
+      "sha256": "11b0fba8bbbfdae6641f214e541f2692e02c459c26c2b47a988c3b28c7e7e306",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "hunting_lindwurms_contract",
+      "sha256": "043bb441294660ecebabe2c708fabbb4b338bf17adc14e03197964eb4baa216b",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "hunting_sand_golems_contract",
+      "sha256": "38e71985c638bc04cb3599661c0eaca11fe8f0bf388bf9117d8766631ce22b4d",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "hunting_schrats_contract",
+      "sha256": "96362de355320541dab8b1109b0551064f3f271f9e4094e4b56fa078a907c78f",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "hunting_serpents_contract",
+      "sha256": "dd9fd8653b2750f341c116c61419eaa7378f76e12c3591de145a4d677e665e86",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "hunting_unholds_contract",
+      "sha256": "92af7933bfcf1e6dd8c96e4d4ae9978737664a3da6a7f02b93027a70875ed4f2",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "hunting_webknechts_contract",
+      "sha256": "0dcab021dee14b1f499e64e6e728e00fbda8c8d4f3076701fe1463e6b7af83ec",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "intercept_raiding_parties_contract",
+      "sha256": "a2614857e9fddd4f4bbf5dc99f946b9a3f3b7ade5ffd6434886a2d3890cbf957",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "investigate_cemetery_contract",
+      "sha256": "3f55320b1d43c53ab43abcc07e26f5479463d2260fce4ad0fdf65f4f2950c4ab",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "last_stand_contract",
+      "sha256": "1ff431b12df7dab44aa9f42a6860bb7cead61940e0bef3f18ca9f2851e791542",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "marauding_greenskins_contract",
+      "sha256": "3612f251d227836475601033c7ab360d826d18d076ffc2fd6aa8ed5548603e7b",
+      "paymentMultCalls": 2,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "obtain_item_contract",
+      "sha256": "8fd5a2e7f9406b016b9c9a888b880f6ea9a789ab9b27eb9a98768504d28d8e04",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "patrol_contract",
+      "sha256": "af981f912e07aba7c824ccea4c55298e9bedefc982b4f2116f05712f5a2ec007",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion",
+        "getPerCount"
+      ]
+    },
+    {
+      "contract": "privateering_contract",
+      "sha256": "919731623218757c99abe45fa9f2459d158d09bd3a66e8e7076fac32f153fb59",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "raid_caravan_contract",
+      "sha256": "bf515ffbf1d1a3196d8a797ec2d21aadb32780d82c6c3306f98a47c8a6f9bb0f",
+      "paymentMultCalls": 1,
+      "poolReferences": 3,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "raze_attached_location_contract",
+      "sha256": "482afb428e905081eb164562e07961d632fd32d05a1b3cfa3d48861bd6e0f0fb",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "restore_location_contract",
+      "sha256": "8d1265e63606b1c69efee0ee0a6be2ecf1b9fae168104c5d68d4f4d35c5650b1",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "return_item_contract",
+      "sha256": "1fd926cafdff69c20b451509d6db14fd64293a5a0dbb1fe1d40078804d232184",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "roaming_beasts_contract",
+      "sha256": "1722f1ce16c6a0996ee49f17821644f38aca64801b870d5959aa81e05e995771",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "roaming_beasts_desert_contract",
+      "sha256": "ca181469bbbaee62ad4d52a165bd1a29cf12e49c8c760351ffe9523368788d94",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "root_out_undead_contract",
+      "sha256": "6897cf76f880597837f5eec1947dcb18762f8bd9f12e761c989f74d00f291d70",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "siege_fortification_contract",
+      "sha256": "aadb77384412585369bee4b36ba4dd70077bcba5c5bf54eee37b8efbd36abfa7",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "slave_uprising_contract",
+      "sha256": "bcd0b061e44bb69cdfccbef34617c6faa67e914d9a69791bd1647b858eb1459a",
+      "paymentMultCalls": 1,
+      "poolReferences": 1,
+      "paymentGetters": [
+        "getInAdvance",
+        "getOnCompletion"
+      ]
+    },
+    {
+      "contract": "tutorial_contract",
+      "sha256": "3c2e0e7d29cc396009efc1bd560cdf19a53de0c2ea17102f697da80e0758cf38",
+      "paymentMultCalls": 0,
+      "poolReferences": 0,
+      "paymentGetters": []
+    }
+  ],
+  "familiesCount": 50,
+  "familiesUsingPaymentMult": 48,
+  "prototype": {
+    "returnItemCompletion": [
+      750,
+      780
+    ],
+    "returnItemIncidentalBribe": [
+      1500,
+      1560
+    ],
+    "maraudingIncidentalMerchantReward": [
+      250.0,
+      260.0
+    ]
+  },
+  "reason": "Shared multiplier/pool/getter seams also affect excluded incidental income or costs. Complete isolation would need native family-specific economic rewrites. The approved honours-first release leaves all pay native."
+}

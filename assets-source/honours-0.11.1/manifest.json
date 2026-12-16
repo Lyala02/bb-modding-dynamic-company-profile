@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "version": "0.11.1",
+  "generatedOn": "2026-10-28",
+  "tool": "Built-in imagegen",
+  "status": "agent_small_size_review_complete_human_pending",
+  "frames": "../frames.json",
+  "references": [
+    {
+      "repository": "bb-modding-dynamic-character-dossier",
+      "path": "assets-source/milestones/tiers-0.6.14/centres/seasoned.png",
+      "sha256": "a1f117a40f79eb28439207d3468bd406cc4fcc4be943c0b71bd25d19f83a1812",
+      "use": "Style reference only"
+    },
+    {
+      "repository": "bb-modding-dynamic-character-dossier",
+      "path": "assets-source/milestones/tiers-0.6.14/centres/company_hand.png",
+      "sha256": "ff0f4eee527a592ec7779840a43c0b772cc25e1ebecb71ed8356ea54f28e9f75",
+      "use": "Style reference only"
+    }
+  ],
+  "assets": {
+    "first_victory": {
+      "tier": "Common",
+      "prompt": "Use case: stylized-concept. Asset type: one production Battle Brothers company honour medal CENTER illustration, for First Blood (first company victory). The two input images are STYLE REFERENCES ONLY, not edit targets. Create a new image matching their gritty hand-painted medieval ink outlines, worn timber, scarred iron, muted crimson and aged ivory, bold readable shapes. Subject: ONE broad battered iron sword planted point down through a cracked discarded round shield, with a short torn red company cloth tied to its pommel. A forceful simple silhouette representing a company's first victory. Set the symbol on ONE front-facing round dark reddish wooden disc like the references; disc diameter about 84% of square canvas, centered with equal clear padding. NO metal outer frame, rim, badge border or decorative wreath: the project's existing approved tier frame is added separately. Genuine transparent RGBA outside the disc, including the corners; no background scene or drop shadow. Keep every part inside the disc. Readable at 40 pixels: large shapes and restrained detail, illustrated rather than photorealistic or 3D. No text, numbers, lettering, watermark, gradients, glow, modern heraldry or multiple panels.",
+      "master": "assets-source/honours-0.11.1/centres/first_victory.png",
+      "masterSHA256": "9c766d371ff600a8ecd1ed3442c9d05cbca2872041b0105442e044d963f53ae4",
+      "output": "mod/gfx/ui/mods/dynamic_company_profile/honours/first_victory.png",
+      "export": "44px readable centre; premultiplied-alpha Lanczos; unchanged 56px DCD tier frame",
+      "outputSHA256": "2f0b8e1454f4ced0bc5e6be095684da34f072ff0dd4bbff933cc04acfa80e9ef"
+    },
+    "ten_victories": {
+      "tier": "Notable",
+      "prompt": "Use case: stylized-concept. Asset type: one production Battle Brothers company honour medal CENTER illustration for A Proven Company. The two input images are STYLE REFERENCES ONLY, not edit targets. Create a new image matching their gritty hand-painted medieval ink outlines, worn timber, scarred iron, muted crimson and aged ivory, bold readable shapes. Subject: Two broad crossed battered iron swords behind one short upright torn crimson and aged ivory company pennon. No shields, crowns or small symbols. Set the symbol on ONE front-facing round dark reddish wooden disc like the references; disc diameter about 84% of square canvas, centered with equal clear padding. NO metal outer frame, rim, badge border or decorative wreath: the project's existing approved tier frame is added separately. Genuine transparent RGBA outside the disc, including the corners; no background scene or drop shadow. Keep every part inside the disc. Readable at 40 pixels: large shapes and restrained detail, illustrated rather than photorealistic or 3D. No text, numbers, lettering, watermark, gradients, glow, modern heraldry or multiple panels.",
+      "master": "assets-source/honours-0.11.1/centres/ten_victories.png",
+      "masterSHA256": "6be5f5e2dc08ebd849898af39df0e9cc20f4d5119a631e3a90a5b47645e4222e",
+      "output": "mod/gfx/ui/mods/dynamic_company_profile/honours/ten_victories.png",
+      "export": "44px readable centre; premultiplied-alpha Lanczos; unchanged 56px DCD tier frame",
+      "outputSHA256": "37b44d6b8857c9cb697124d89ed721be7f498ad42f30c5f54fe34af4df6257a6"
+    },
+    "five_streak": {
+      "tier": "Notable",
+      "prompt": "Use case: stylized-concept. Asset type: one production Battle Brothers company honour medal CENTER illustration for Unbroken. The two input images are STYLE REFERENCES ONLY, not edit targets. Create a new image matching their gritty hand-painted medieval ink outlines, worn timber, scarred iron, muted crimson and aged ivory, bold readable shapes. Subject: ONE broad intact iron-faced round shield with a thick unbroken iron chain stretched across its face, a small torn crimson cloth at its lower edge. Keep the shield and chain large and instantly readable. Set the symbol on ONE front-facing round dark reddish wooden disc like the references; disc diameter about 84% of square canvas, centered with equal clear padding. NO metal outer frame, rim, badge border or decorative wreath: the project's existing approved tier frame is added separately. Genuine transparent RGBA outside the disc, including the corners; no background scene or drop shadow. Keep every part inside the disc. Readable at 40 pixels: large shapes and restrained detail, illustrated rather than photorealistic or 3D. No text, numbers, lettering, watermark, gradients, glow, modern heraldry or multiple panels.",
+      "master": "assets-source/honours-0.11.1/centres/five_streak.png",
+      "masterSHA256": "ed08097c104c258474d05d03df1c4b1889b51390421907c4dfe58ecf1d06964d",
+      "output": "mod/gfx/ui/mods/dynamic_company_profile/honours/five_streak.png",
+      "export": "44px readable centre; premultiplied-alpha Lanczos; unchanged 56px DCD tier frame",
+      "outputSHA256": "a714822b08f174ce0385acb1f897efaab9c1de0957f389a1102edd29165e63dc"
+    },
+    "ten_contracts": {
+      "tier": "Notable",
+      "prompt": "Use case: stylized-concept. Asset type: one production Battle Brothers company honour medal CENTER illustration for A Word Kept. The two input images are STYLE REFERENCES ONLY, not edit targets. Create a new image matching their gritty hand-painted medieval ink outlines, worn timber, scarred iron, muted crimson and aged ivory, bold readable shapes. Subject: ONE large rolled and partly open aged ivory contract parchment, tied with a broad crimson ribbon and a prominent round red wax seal; one short dark quill diagonally behind it. Parchment has no written marks or lettering. Set the symbol on ONE front-facing round dark reddish wooden disc like the references; disc diameter about 84% of square canvas, centered with equal clear padding. NO metal outer frame, rim, badge border or decorative wreath: the project's existing approved tier frame is added separately. Genuine transparent RGBA outside the disc, including the corners; no background scene or drop shadow. Keep every part inside the disc. Readable at 40 pixels: large shapes and restrained detail, illustrated rather than photorealistic or 3D. No text, numbers, lettering, watermark, gradients, glow, modern heraldry or multiple panels.",
+      "master": "assets-source/honours-0.11.1/centres/ten_contracts.png",
+      "masterSHA256": "e13b28c11d7cf18fd1c2c67e581ca9ee5a1609cd7b13ef3e715109da055437a0",
+      "output": "mod/gfx/ui/mods/dynamic_company_profile/honours/ten_contracts.png",
+      "export": "44px readable centre; premultiplied-alpha Lanczos; unchanged 56px DCD tier frame",
+      "outputSHA256": "100ece22df7a1320c14b88a83ff42d24f5e78e4fb5cf82b81779cff9ec89f7ec"
+    },
+    "thirty_days": {
+      "tier": "Common",
+      "prompt": "Use case: stylized-concept. Asset type: one production Battle Brothers company honour medal CENTER illustration for A Month Under Arms. The two input images are STYLE REFERENCES ONLY, not edit targets. Create a new image matching their gritty hand-painted medieval ink outlines, worn timber, scarred iron, muted crimson and aged ivory, bold readable shapes. Subject: ONE large battered medieval hourglass with an iron frame, pale sand, and a short torn crimson company ribbon tied around its middle. A bold easily recognized hourglass silhouette. No banners, clocks or tiny symbols. Set the symbol on ONE front-facing round dark reddish wooden disc like the references; disc diameter about 84% of square canvas, centered with equal clear padding. NO metal outer frame, rim, badge border or decorative wreath: the project's existing approved tier frame is added separately. Genuine transparent RGBA outside the disc, including the corners; no background scene or drop shadow. Keep every part inside the disc. Readable at 40 pixels: large shapes and restrained detail, illustrated rather than photorealistic or 3D. No text, numbers, lettering, watermark, gradients, glow, modern heraldry or multiple panels.",
+      "master": "assets-source/honours-0.11.1/centres/thirty_days.png",
+      "masterSHA256": "d03543c5f3df8e665e5fc38329953ff0bc345d2779b0e40ce81230fda74e1485",
+      "output": "mod/gfx/ui/mods/dynamic_company_profile/honours/thirty_days.png",
+      "export": "44px readable centre; premultiplied-alpha Lanczos; unchanged 56px DCD tier frame",
+      "outputSHA256": "5dba680d25a623c207290e164823374210857388f3e2a2419452e0f77b9b814c"
+    },
+    "twelve_members": {
+      "tier": "Common",
+      "prompt": "Use case: stylized-concept. Asset type: one production Battle Brothers company honour medal CENTER illustration for A Full Company. The two input images are STYLE REFERENCES ONLY, not edit targets. Create a new image matching their gritty hand-painted medieval ink outlines, worn timber, scarred iron, muted crimson and aged ivory, bold readable shapes. Subject: THREE broad overlapping battered round shields, one iron, one crimson, one aged ivory, beneath a short upright crimson company pennon. A strong company gathering silhouette, just three shields, no tiny people or repeated weapons. Set the symbol on ONE front-facing round dark reddish wooden disc like the references; disc diameter about 84% of square canvas, centered with equal clear padding. NO metal outer frame, rim, badge border or decorative wreath: the project's existing approved tier frame is added separately. Genuine transparent RGBA outside the disc, including the corners; no background scene or drop shadow. Keep every part inside the disc. Readable at 40 pixels: large shapes and restrained detail, illustrated rather than photorealistic or 3D. No text, numbers, lettering, watermark, gradients, glow, modern heraldry or multiple panels.",
+      "master": "assets-source/honours-0.11.1/centres/twelve_members.png",
+      "masterSHA256": "f7baa4837200d341bd3289110ff561749b8f9e8ba3a5714b5e2cd91ab6327ec7",
+      "output": "mod/gfx/ui/mods/dynamic_company_profile/honours/twelve_members.png",
+      "export": "44px readable centre; premultiplied-alpha Lanczos; unchanged 56px DCD tier frame",
+      "outputSHA256": "3821f1de12e9ca741b285b80baf892bfb799d6e2cfcad224e5550f4f6a5307f6"
+    },
+    "top_three": {
+      "tier": "Renowned",
+      "prompt": "Use case: stylized-concept. Asset type: one production Battle Brothers company honour medal CENTER illustration for A Name Worth Hiring. The two input images are STYLE REFERENCES ONLY, not edit targets. Create a new image matching their gritty hand-painted medieval ink outlines, worn timber, scarred iron, muted crimson and aged ivory, bold readable shapes. Subject: ONE large ivory contract scroll with a prominent crimson wax seal, standing behind a bold iron gauntlet that grips the lower edge. Three broad dark gold laurel leaves fan out behind the scroll, entirely inside the disc. No writing or tiny symbols. Set the symbol on ONE front-facing round dark reddish wooden disc like the references; disc diameter about 84% of square canvas, centered with equal clear padding. NO metal outer frame, rim, badge border or decorative wreath: the project's existing approved tier frame is added separately. Genuine transparent RGBA outside the disc, including the corners; no background scene or drop shadow. Keep every part inside the disc. Readable at 40 pixels: large shapes and restrained detail, illustrated rather than photorealistic or 3D. No text, numbers, lettering, watermark, gradients, glow, modern heraldry or multiple panels.",
+      "master": "assets-source/honours-0.11.1/centres/top_three.png",
+      "masterSHA256": "a20ab810ac7a1bc2178f22a9d69fe7bc0cb14b447b9b1b2459bc094f1f4e8732",
+      "output": "mod/gfx/ui/mods/dynamic_company_profile/honours/top_three.png",
+      "export": "44px readable centre; premultiplied-alpha Lanczos; unchanged 56px DCD tier frame",
+      "outputSHA256": "58d7173f51e09b2b2b74674319db52fed3bb12847f1e3c25aa374c59d328be7a"
+    },
+    "unique_lead": {
+      "tier": "Legendary",
+      "prompt": "Use case: stylized-concept. Asset type: one production Battle Brothers company honour medal CENTER illustration for First Among Free Companies. The two input images are STYLE REFERENCES ONLY, not edit targets. Create a new image matching their gritty hand-painted medieval ink outlines, worn timber, scarred iron, muted crimson and aged ivory, bold readable shapes. Subject: ONE tall bold crimson and aged ivory company standard on an iron spear, with a single large worn gold laurel crown placed around the middle of its shaft. The crown is an object in the central scene, not an outer medal border. Simple strong victorious silhouette, no text. Set the symbol on ONE front-facing round dark reddish wooden disc like the references; disc diameter about 84% of square canvas, centered with equal clear padding. NO metal outer frame, rim, badge border or decorative wreath: the project's existing approved tier frame is added separately. Genuine transparent RGBA outside the disc, including the corners; no background scene or drop shadow. Keep every part inside the disc. Readable at 40 pixels: large shapes and restrained detail, illustrated rather than photorealistic or 3D. No text, numbers, lettering, watermark, gradients, glow, modern heraldry or multiple panels.",
+      "master": "assets-source/honours-0.11.1/centres/unique_lead.png",
+      "masterSHA256": "1a5847a906c031a79a84cf072976cd099b314788c6b52c5faafc06fcf9bb1021",
+      "output": "mod/gfx/ui/mods/dynamic_company_profile/honours/unique_lead.png",
+      "export": "44px readable centre; premultiplied-alpha Lanczos; unchanged 56px DCD tier frame",
+      "outputSHA256": "0e6884f83e0291d156511480a39d9c55a5e26179f73e967116421af789205c4a"
+    },
+    "rival_defeated": {
+      "tier": "Renowned",
+      "prompt": "Use case: stylized-concept. Asset type: one production Battle Brothers company honour medal CENTER illustration for A Rival Laid Low. The two input images are STYLE REFERENCES ONLY, not edit targets. Create a new image matching their gritty hand-painted medieval ink outlines, worn timber, scarred iron, muted crimson and aged ivory, bold readable shapes. Subject: ONE upright battered iron spear carrying a short crimson company pennon, planted through ONE broken rival standard with a torn dark blue banner lying diagonally below. Clear large opposed shapes; the upright crimson standard stands whole, the blue rival standard is snapped. No swords or tiny figures. Set the symbol on ONE front-facing round dark reddish wooden disc like the references; disc diameter about 84% of square canvas, centered with equal clear padding. NO metal outer frame, rim, badge border or decorative wreath: the project's existing approved tier frame is added separately. Genuine transparent RGBA outside the disc, including the corners; no background scene or drop shadow. Keep every part inside the disc. Readable at 40 pixels: large shapes and restrained detail, illustrated rather than photorealistic or 3D. No text, numbers, lettering, watermark, gradients, glow, modern heraldry or multiple panels.",
+      "master": "assets-source/honours-0.11.1/centres/rival_defeated.png",
+      "masterSHA256": "75a9bb23368a2ea0c797c23f2e65177b33648f7ee5eb077eb3bf6c4f851dbe5a",
+      "output": "mod/gfx/ui/mods/dynamic_company_profile/honours/rival_defeated.png",
+      "export": "44px readable centre; premultiplied-alpha Lanczos; unchanged 56px DCD tier frame",
+      "outputSHA256": "4a7d62fe241b66efaa89c9e7650791027d76e1e99ba8bc63e63909e84b472f87"
+    }
+  }
+}

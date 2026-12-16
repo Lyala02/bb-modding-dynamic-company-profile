@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "version": "0.8.0",
+  "reviewDate": "2026-10-26",
+  "status": "agent_editorial_review_complete_native_human_pending",
+  "scope": "Final complete-sentence editorial review of all eight focuses, six assignments with success/setback variants, twelve terminal lines, four retained authored profiles, company reports and Character copy. No new pixels. Native gameplay remains unaccepted by this editorial receipt; human taste review is optional and separate.",
+  "charters": [
+    {
+      "key": "pale_sashes",
+      "disposition": "retain",
+      "review": "Shared drill and spear line, now a disciplined-generalist resident. No captain biography."
+    },
+    {
+      "key": "iron_measure",
+      "disposition": "retain",
+      "review": "Shield-line company, now a caravan-guard resident. No hidden troop list."
+    },
+    {
+      "key": "cinder_hounds",
+      "disposition": "retain",
+      "review": "Handlers and dogs, now beast slayers. Dogs are not named men."
+    },
+    {
+      "key": "red_account",
+      "disposition": "retain",
+      "review": "Heavy melee company, now greenskin fighters. No promised victory."
+    }
+  ],
+  "presentation": [
+    "Character shows the three existing benefits once, two utility traditions, the wage scar, three expertise rows, active fear and the latest recovered episode. Barter is described in percentage points.",
+    "All five tabs occupy one horizontal row. The four charter backgrounds and doctrines remain authored; generated profiles use complete bounded focus sentences.",
+    "Company reports show focus labels, dated knowledge and unranked unknown identities. They do not expose treasury, coordinates, current private assignments or native party IDs.",
+    "Published outcomes retain a separate actual outcome day. Opening a profile or witnessing another company cannot reveal later private work or relabel the old outcome as a new assignment.",
+    "Assignment success and setback variants are complete sentences. They do not promise unsupported exact casualties, advances, half-pay or additional travel days. The terminal cause must agree with the company fate.",
+    "The campaign option explains that residents share ordinary native mercenary slots and create no extra parties. Existing artwork and banner brushes are retained.",
+    "The native-framed profile has a quiet content surface, readable text, five horizontal tabs and keyboard-accessible report details. Honours precede their rank qualification details; Overview uses compact benefits and standing summaries.",
+    "Character separates current traditions, recovered conditions, unearned traditions and risks. Conditional, dormant and recovered effects are explicit. Qualification counters belong only to unearned traditions; active fear shows recovery progress. Earned status and effects survive loss of a current tally.",
+    "Blood-price Reputation is an adverse permanent wage scar or an unearned risk, never a goal. A closed first-hundred-day window is explicit. Recovered episode dates and future protection expiry use distinct labels.",
+    "Expertise cards name orcs, the undead or beasts. Existing public row IDs/statuses and qualifications are unchanged; report/profile copy preserves dated observation and privacy meaning without authorship or engine jargon.",
+    "Clicking any published company ranking row opens a separate profile popup. Background, doctrine, usual work and known chronicle are entirely outside the standings list. Native/player/provider rows without a sidecar still receive an honest public report snapshot.",
+    "NPC brother count is Unknown because the public report exposes no observed headcount. The player company uses its own public Members snapshot. The known chronicle contains only available dated observations, published outcomes and confirmed fate; an empty chronicle stays empty.",
+    "Popup ownership includes the exact data, epoch, open token, request/report and monotonic dialog serial. Main hide, tab/render and disconnect discard stale dialogs. Native MenuStack owns the one physical Escape child pop; JavaScript Escape sends no duplicate pop. Close/focus trapping and native close notifications return focus to the current originating row.",
+    "The separate popup omits two repeated explanation paragraphs. Unknown brother count, reported status/renown, report date and dated Known chronicle remain visible; the main About report disclosure retains the full assessment/privacy guidance."
+  ],
+  "pending": [
+    "Native wage, food, expertise and fear on a real campaign",
+    "One populated Character screen for a person, optional and separate from this technical pass"
+  ],
+  "sources": [
+    {
+      "path": "mod/dynamic_company_profile/living_defs.nut",
+      "sha256": "ac7335228d4cab3e268494ec27102450ad87a4e20475ed0f3b453f58726964c9"
+    },
+    {
+      "path": "mod/dynamic_company_profile/character.nut",
+      "sha256": "32cc7b652882a3aa0c98359f5c6ac00ed6d655e544c23d8d4a6939591d3b802c"
+    },
+    {
+      "path": "mod/dynamic_company_profile/rivals.nut",
+      "sha256": "07d7ff44adf1006b6173253109da9d3c51b0c974bfcb98d9cfb34dda1c13fdf6"
+    },
+    {
+      "path": "mod/dynamic_company_profile/passives.nut",
+      "sha256": "c919a8b1fbc4c823cf5f68742e5ea8feae8c523d192e2e7d33e6e324a30b8b8a"
+    },
+    {
+      "path": "mod/ui/mods/dynamic_company_profile/company.js",
+      "sha256": "f98a3a84c5804e4ae91a944bfb7a97368545e8ce4b53859f97adfa6e79c1782b"
+    },
+    {
+      "path": "mod/ui/mods/dynamic_company_profile/company.css",
+      "sha256": "bba445944e8acc32c49fdbb4e7ddd96936672fecee882b07ae726841353fafd5"
+    },
+    {
+      "path": "mod/dynamic_company_profile/living.nut",
+      "sha256": "40ca210c08222046d2ff5de4b549f31f7cbaa9381e3aefce84c259bcae366b5d"
+    },
+    {
+      "path": "mod/dynamic_company_profile/companies.nut",
+      "sha256": "18e1f425f3112063cb9b2be5b25fb45359fbf2eb4399b6da7b66acbe4ec7bb58"
+    },
+    {
+      "path": "mod/dynamic_company_profile/settings.nut",
+      "sha256": "62bb8d7c9e082166dbb620bd65b30d461ed82873a81dd2a68a37cbe22438e9ad"
+    },
+    {
+      "path": "mod/dynamic_company_profile/ui.nut",
+      "sha256": "577fecf0754de90964285874baf755c35f353168e92304952774bfc7a617cbec"
+    },
+    {
+      "path": "mod/scripts/ui/screens/world/company_profile_screen.nut",
+      "sha256": "c503d3a30cf5e6e4746eab805d101b287718264864b32fceb19d6f5b291513d0"
+    }
+  ]
+}
